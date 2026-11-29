@@ -12032,6 +12032,30 @@
         }
       }
     },
+    "i18n.app.settings.keyboard.functionality.enable_clipboard" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Enable keyboard clipboard"
+          }
+        }
+      }
+    },
+    "i18n.app.settings.keyboard.functionality.enable_clipboard_description" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Add the clipboard functionality to the keyboard for saving text."
+          }
+        }
+      }
+    },
     "i18n.app.settings.keyboard.functionality.hold_for_alt_chars" : {
       "comment" : "",
       "extractionState" : "stale",
