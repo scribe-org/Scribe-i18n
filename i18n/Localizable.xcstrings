@@ -10101,6 +10101,42 @@
         }
       }
     },
+    "i18n.app.keyboard.clipboard.clipboard_is_off" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Clipboard is off"
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.clipboard_is_off_body" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Enable the clipboard to save and paste copied text across apps."
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.clipboard_turn_on" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Turn on clipboard"
+          }
+        }
+      }
+    },
     "i18n.app.keyboard.command_bar" : {
       "comment" : "",
       "extractionState" : "stale",
