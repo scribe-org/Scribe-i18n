@@ -64,6 +64,7 @@
   "i18n.app.installation.keyboard.keyboard_settings": "Ouvrez les paramètres du clavier",
   "i18n.app.installation.keyboard.keyboards_bold": "Claviers",
   "i18n.app.installation.keyboard.scribe_settings": "Ouvrez les paramètres de Scribe",
+  "i18n.app.installation.keyboard.select_keyboards_android": "Lors de la saisie, appuyez sur 🌐/{select_keyboard_icon} pour sélectionner le clavier",
   "i18n.app.installation.keyboard.text_1": "Sélectionner",
   "i18n.app.installation.keyboard.text_2": "Activez les claviers que vous souhaitez utiliser",
   "i18n.app.installation.keyboard.text_3": "Lors de la saisie, appuyez sur",
