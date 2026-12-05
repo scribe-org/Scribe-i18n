@@ -64,7 +64,7 @@
   "i18n.app.installation.keyboard.keyboard_settings": "افتح إعدادات لوحة المفاتيح",
   "i18n.app.installation.keyboard.keyboards_bold": "لوحات المفاتيح",
   "i18n.app.installation.keyboard.scribe_settings": "افتح إعدادات Scribe",
-  "i18n.app.installation.keyboard.select_keyboards_android": "عند الكتابة، اضغط 🌐/{select_keyboard_icon} لاختيار لوحات المفاتيح",
+  "i18n.app.installation.keyboard.select_keyboards_android": "عند الكتابة، اضغط {globe_icon}/{keyboard_icon} لاختيار لوحات المفاتيح (أو اضغط مطولاً على {mic_icon} في بعض الأجهزة)",
   "i18n.app.installation.keyboard.text_1": "اختر",
   "i18n.app.installation.keyboard.text_2": "قم بتنشيط لوحات المفاتيح التي تريد استخدامها",
   "i18n.app.installation.keyboard.text_3": "عند الكتابة، اضغط",
