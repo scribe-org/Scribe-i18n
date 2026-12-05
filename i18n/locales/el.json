@@ -89,6 +89,7 @@
   "i18n.app.installation.keyboard.keyboard_settings": "Άνοιγμα ρυθμίσεων πληκτρολογίου",
   "i18n.app.installation.keyboard.keyboards_bold": "Πληκτρολόγια",
   "i18n.app.installation.keyboard.scribe_settings": "Άνοιγμα ρυθμίσεων Scribe",
+  "i18n.app.installation.keyboard.select_keyboards_android": "Όταν πληκτρολογείτε, πατήστε {globe_icon}/{keyboard_icon} για να επιλέξετε πληκτρολόγια (ή κρατήστε πατημένο το {mic_icon} σε ορισμένες συσκευές)",
   "i18n.app.installation.keyboard.text_1": "Επιλέξτε",
   "i18n.app.installation.keyboard.text_2": "Ενεργοποιήστε τα πληκτρολόγια που θέλετε να χρησιμοποιήσετε",
   "i18n.app.installation.keyboard.text_3": "Όταν πληκτρολογείτε, πατήστε",

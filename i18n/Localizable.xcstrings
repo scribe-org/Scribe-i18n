@@ -9393,6 +9393,114 @@
         }
       }
     },
+    "i18n.app.installation.keyboard.select_keyboards_android" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "عند الكتابة، اضغط {globe_icon}/{keyboard_icon} لاختيار لوحات المفاتيح (أو اضغط مطولاً على {mic_icon} في بعض الأجهزة)"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "টাইপ করার সময়, প্রেস করুন {globe_icon}/{keyboard_icon} কীবোর্ড নির্বাচন করতে (অথবা কিছু ডিভাইসে {mic_icon} দীর্ঘক্ষণ ধরে রাখুন)"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Drücke beim Tippen auf {globe_icon}/{keyboard_icon}, um Tastaturen auszuwählen (oder halte auf manchen Geräten {mic_icon} gedrückt)"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Όταν πληκτρολογείτε, πατήστε {globe_icon}/{keyboard_icon} για να επιλέξετε πληκτρολόγια (ή κρατήστε πατημένο το {mic_icon} σε ορισμένες συσκευές)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "When typing, press {globe_icon}/{keyboard_icon} to select keyboards (or long-hold {mic_icon} on some devices)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Al escribir, presiona {globe_icon}/{keyboard_icon} para seleccionar teclados (o mantén presionado {mic_icon} en algunos dispositivos)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Lors de la saisie, appuyez sur {globe_icon}/{keyboard_icon} pour sélectionner le clavier (ou maintenez appuyé sur {mic_icon} sur certains appareils)"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "टाइप करते समय दबाएं {globe_icon}/{keyboard_icon} कीबोर्ड चुनने के लिए (या कुछ डिवाइस पर {mic_icon} को दबाकर रखें)"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Saat mengetik, tekan {globe_icon}/{keyboard_icon} untuk memilih keyboard (atau tekan dan tahan {mic_icon} di beberapa perangkat)"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ಟೈಪ್ ಮಾಡುವಾಗ, ಒತ್ತಿರಿ {globe_icon}/{keyboard_icon} ಕೀಬೋರ್ಡ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲು (ಅಥವಾ ಕೆಲವು ಸಾಧನಗಳಲ್ಲಿ {mic_icon} ಅನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "입력 시, 다음을 누르세요 {globe_icon}/{keyboard_icon} 키보드를 선택할 수 있습니다 (일부 기기에서는 {mic_icon}을 길게 누르세요)."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "टाइप करताना दाबा {globe_icon}/{keyboard_icon} कीबोर्ड निवडण्यासाठी (किंवा काही डिव्हाइसवर {mic_icon} दाबून ठेवा)"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "टाइप गर्दा, थिच्नुहोस् {globe_icon}/{keyboard_icon} किबोर्ड चयन गर्न (वा केही उपकरणहरूमा {mic_icon} लामो समय थिचिराख्नुहोस्)"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Ao digitar, aperte {globe_icon}/{keyboard_icon} para selecionar teclados (ou segure {mic_icon} em alguns dispositivos)"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Medans du skriver, tryck {globe_icon}/{keyboard_icon} för att välja tangentbord (eller håll ner {mic_icon} på vissa enheter)"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "தட்டச்சு செய்யும் போது, அமுக்கவும் {globe_icon}/{keyboard_icon} விசைப்பலகைகளைத் தேர்ந்தெடுக்க (அல்லது சில சாதனங்களில் {mic_icon} ஐ அழுத்திப் பிடித்திருக்கவும்)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Yazarken, bas {globe_icon}/{keyboard_icon} klavyeleri seçmek için (veya bazı cihazlarda {mic_icon} simgesine basılı tutun)"
+          }
+        }
+      }
+    },
     "i18n.app.installation.keyboard.text_1" : {
       "comment" : "",
       "localizations" : {
@@ -10257,26 +10365,50 @@
         }
       }
     },
-    "i18n.app.keyboard.tutorial.description" : {
+    "i18n.app.keyboard.tutorial.description_android" : {
       "comment" : "",
       "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "",
-            "value" : "This quick tutorial will show you how to use Scribe to support writing in your second language.\n\nMake sure you select the desired Scribe keyboard by pressing 🌐 when typing."
+            "value" : "This quick tutorial will show you how to use Scribe to support writing in your second language.\n\nMake sure you select the desired Scribe keyboard by pressing {globe_icon}/{keyboard_icon} when typing (or long-holding {mic_icon} on some devices)."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "",
-            "value" : "यह त्वरित ट्यूटोरियल आपको दिखाएगा कि आप अपनी दूसरी भाषा में लिखने में सहायता के लिए Scribe का उपयोग कैसे करें।\n\nटाइप करते समय 🌐 दबाकर सुनिश्चित करें कि आपने वांछित Scribe कीबोर्ड चुना है।"
+            "value" : "यह त्वरित ट्यूटोरियल आपको दिखाएगा कि आप अपनी दूसरी भाषा में लिखने में सहायता के लिए Scribe का उपयोग कैसे करें।\n\nटाइप करते समय {globe_icon}/{keyboard_icon} दबाकर सुनिश्चित करें कि आपने वांछित Scribe कीबोर्ड चुना है (या कुछ डिवाइस पर {mic_icon} को दबाकर रखें)।"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "",
-            "value" : "ಈ ತ್ವರಿತ ಟ್ಯುಟೋರಿಯಲ್ ನಿಮ್ಮ ಎರಡನೇ ಭಾಷೆಯಲ್ಲಿ ಬರೆಯಲು ಬೆಂಬಲಿಸಲು Scribe ಅನ್ನು ಹೇಗೆ ಬಳಸುವುದು ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ.\n\nಟೈಪ್ ಮಾಡುವಾಗ 🌐 ಒತ್ತುವ ಮೂಲಕ ನೀವು ಬಯಸಿದ Scribe ಕೀಬೋರ್ಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+            "value" : "ಈ ತ್ವರಿತ ಟ್ಯುಟೋರಿಯಲ್ ನಿಮ್ಮ ಎರಡನೇ ಭಾಷೆಯಲ್ಲಿ ಬರೆಯಲು ಬೆಂಬಲಿಸಲು Scribe ಅನ್ನು ಹೇಗೆ ಬಳಸುವುದು ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ.\n\nಟೈಪ್ ಮಾಡುವಾಗ {globe_icon}/{keyboard_icon} ಒತ್ತುವ ಮೂಲಕ ನೀವು ಬಯಸಿದ Scribe ಕೀಬೋರ್ಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ (ಅಥವಾ ಕೆಲವು ಸಾಧನಗಳಲ್ಲಿ {mic_icon} ಅನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ)."
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.tutorial.description_ios" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "This quick tutorial will show you how to use Scribe to support writing in your second language.\n\nMake sure you select the desired Scribe keyboard by pressing {globe_icon} when typing."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "यह त्वरित ट्यूटोरियल आपको दिखाएगा कि आप अपनी दूसरी भाषा में लिखने में सहायता के लिए Scribe का उपयोग कैसे करें।\n\nटाइप करते समय {globe_icon} दबाकर सुनिश्चित करें कि आपने वांछित Scribe कीबोर्ड चुना है।"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ಈ ತ್ವರಿತ ಟ್ಯುಟೋರಿಯಲ್ ನಿಮ್ಮ ಎರಡನೇ ಭಾಷೆಯಲ್ಲಿ ಬರೆಯಲು ಬೆಂಬಲಿಸಲು Scribe ಅನ್ನು ಹೇಗೆ ಬಳಸುವುದು ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ.\n\nಟೈಪ್ ಮಾಡುವಾಗ {globe_icon} ಒತ್ತುವ ಮೂಲಕ ನೀವು ಬಯಸಿದ Scribe ಕೀಬೋರ್ಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
           }
         }
       }
@@ -10545,26 +10677,50 @@
         }
       }
     },
-    "i18n.app.keyboard.tutorial.select_keyboard" : {
+    "i18n.app.keyboard.tutorial.select_keyboard_android" : {
       "comment" : "",
       "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "",
-            "value" : "Press the 🌐 button to select a Scribe keyboard."
+            "value" : "Press {globe_icon}/{keyboard_icon} to select a Scribe keyboard (or long-hold {mic_icon} on some devices)."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "",
-            "value" : "Scribe कीबोर्ड चुनने के लिए 🌐 बटन दबाएं।"
+            "value" : "Scribe कीबोर्ड चुनने के लिए {globe_icon}/{keyboard_icon} दबाएं (या कुछ डिवाइस पर {mic_icon} को दबाकर रखें)।"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "",
-            "value" : "Scribe ಕೀಬೋರ್ಡ್ ಆಯ್ಕೆ ಮಾಡಲು 🌐 ಬಟನ್ ಒತ್ತಿ."
+            "value" : "Scribe ಕೀಬೋರ್ಡ್ ಆಯ್ಕೆ ಮಾಡಲು {globe_icon}/{keyboard_icon} ಒತ್ತಿ (ಅಥವಾ ಕೆಲವು ಸಾಧನಗಳಲ್ಲಿ {mic_icon} ಅನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ)."
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.tutorial.select_keyboard_ios" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Press the {globe_icon} button to select a Scribe keyboard."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe कीबोर्ड चुनने के लिए {globe_icon} बटन दबाएं।"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe ಕೀಬೋರ್ಡ್ ಆಯ್ಕೆ ಮಾಡಲು {globe_icon} ಬಟನ್ ಒತ್ತಿ."
           }
         }
       }

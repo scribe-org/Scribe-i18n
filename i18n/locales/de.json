@@ -80,6 +80,7 @@
   "i18n.app.installation.keyboard.keyboard_settings": "Tastatureinstellungen öffnen",
   "i18n.app.installation.keyboard.keyboards_bold": "Tastaturen",
   "i18n.app.installation.keyboard.scribe_settings": "Scribe-Einstellungen öffnen",
+  "i18n.app.installation.keyboard.select_keyboards_android": "Drücke beim Tippen auf {globe_icon}/{keyboard_icon}, um Tastaturen auszuwählen (oder halte auf manchen Geräten {mic_icon} gedrückt)",
   "i18n.app.installation.keyboard.text_1": "Drücke auf",
   "i18n.app.installation.keyboard.text_2": "Wähle die Tastaturen aus, die du benutzen möchtest",
   "i18n.app.installation.keyboard.text_3": "Drücke beim Tippen auf",

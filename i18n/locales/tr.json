@@ -65,6 +65,7 @@
   "i18n.app.installation.keyboard.keyboard_settings": "Klavye ayarlarını aç",
   "i18n.app.installation.keyboard.keyboards_bold": "Klavye",
   "i18n.app.installation.keyboard.scribe_settings": "Scribe ayarlarını aç",
+  "i18n.app.installation.keyboard.select_keyboards_android": "Yazarken, bas {globe_icon}/{keyboard_icon} klavyeleri seçmek için (veya bazı cihazlarda {mic_icon} simgesine basılı tutun)",
   "i18n.app.installation.keyboard.text_1": "Seç",
   "i18n.app.installation.keyboard.text_2": "Kullanmak istediğiniz klavyeleri etkinleştir",
   "i18n.app.installation.keyboard.text_3": "Yazarken, bas",
