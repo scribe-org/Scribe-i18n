@@ -64,6 +64,7 @@
   "i18n.app.installation.keyboard.keyboard_settings": "कीबोर्ड सेटिंग्ज उघडा",
   "i18n.app.installation.keyboard.keyboards_bold": "कीबोर्ड",
   "i18n.app.installation.keyboard.scribe_settings": "स्क्राइब सेटिंग्ज उघडा",
+  "i18n.app.installation.keyboard.select_keyboards_android": "टाइप करताना दाबा {globe_icon}/{keyboard_icon} कीबोर्ड निवडण्यासाठी (किंवा काही डिव्हाइसवर {mic_icon} दाबून ठेवा)",
   "i18n.app.installation.keyboard.text_1": "निवडा",
   "i18n.app.installation.keyboard.text_2": "तुम्हाला वापरायचे असलेले कीबोर्ड सक्रिय करा",
   "i18n.app.installation.keyboard.text_3": "टाइप करताना दाबा",

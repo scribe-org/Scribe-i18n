@@ -143,6 +143,7 @@
     <string name="i18n.app.installation.keyboard.keyboard_settings">Open keyboard settings</string>
     <string name="i18n.app.installation.keyboard.keyboards_bold">Keyboards</string>
     <string name="i18n.app.installation.keyboard.scribe_settings">Open Scribe settings</string>
+    <string name="i18n.app.installation.keyboard.select_keyboards_android">When typing, press {globe_icon}/{keyboard_icon} to select keyboards (or long-hold {mic_icon} on some devices)</string>
     <string name="i18n.app.installation.keyboard.text_1">Select</string>
     <string name="i18n.app.installation.keyboard.text_2">Activate keyboards that you want to use</string>
     <string name="i18n.app.installation.keyboard.text_3">When typing, press</string>
@@ -161,7 +162,8 @@
     <string name="i18n.app.keyboard.shift">Shift</string>
     <string name="i18n.app.keyboard.suggestion">Suggestion</string>
     <string name="i18n.app.keyboard.tutorial.chapters">Tutorial chapters</string>
-    <string name="i18n.app.keyboard.tutorial.description">This quick tutorial will show you how to use Scribe to support writing in your second language.\n\nMake sure you select the desired Scribe keyboard by pressing 🌐 when typing.</string>
+    <string name="i18n.app.keyboard.tutorial.description_android">This quick tutorial will show you how to use Scribe to support writing in your second language.\n\nMake sure you select the desired Scribe keyboard by pressing {globe_icon}/{keyboard_icon} when typing (or long-holding {mic_icon} on some devices).</string>
+    <string name="i18n.app.keyboard.tutorial.description_ios">This quick tutorial will show you how to use Scribe to support writing in your second language.\n\nMake sure you select the desired Scribe keyboard by pressing {globe_icon} when typing.</string>
     <string name="i18n.app.keyboard.tutorial.finish_tutorial">Finish tutorial</string>
     <string name="i18n.app.keyboard.tutorial.next">Next</string>
     <string name="i18n.app.keyboard.tutorial.non_scribe_keyboard">Non-Scribe Keyboard</string>
@@ -173,7 +175,8 @@
     <string name="i18n.app.keyboard.tutorial.noun_plurals">Noun plurals</string>
     <string name="i18n.app.keyboard.tutorial.noun_plurals.instruction">Scribe can easily find the plural of any noun that Wikidata has. Tap the pencil-like Scribe key on the top-left corner of your keyboard, and select {plural}.\n\nThen write the noun you want the plural for, press ▶, and the plural will be returned to you.</string>
     <string name="i18n.app.keyboard.tutorial.noun_plurals.invalid_language">Noun plurals are not available for {language} as nouns don\'t have grammatical number. Please proceed to the next tutorial.</string>
-    <string name="i18n.app.keyboard.tutorial.select_keyboard">Press the 🌐 button to select a Scribe keyboard.</string>
+    <string name="i18n.app.keyboard.tutorial.select_keyboard_android">Press {globe_icon}/{keyboard_icon} to select a Scribe keyboard (or long-hold {mic_icon} on some devices).</string>
+    <string name="i18n.app.keyboard.tutorial.select_keyboard_ios">Press the {globe_icon} button to select a Scribe keyboard.</string>
     <string name="i18n.app.keyboard.tutorial.start_full_tutorial">Start full tutorial</string>
     <string name="i18n.app.keyboard.tutorial.verb_conjugation">Verb conjugation</string>
     <string name="i18n.app.keyboard.tutorial.verb_conjugation.instruction">Scribe can conjugate any verb on Wikidata! Tap the pencil-like Scribe key on the top-left corner of your keyboard, and select {conjugate}.\n\nWrite the verb you want to conjugate, press ▶, and your will see a table with all the verb tenses. Select the one you need and it will be inserted!</string>
