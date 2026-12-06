@@ -157,6 +157,13 @@
     <string name="i18n.app.keyboard.clipboard.clipboard_is_off">Clipboard is off</string>
     <string name="i18n.app.keyboard.clipboard.clipboard_is_off_body">Enable the clipboard to save and paste copied text across apps.</string>
     <string name="i18n.app.keyboard.clipboard.clipboard_turn_on">Turn on clipboard</string>
+    <string name="i18n.app.keyboard.clipboard.section_pinned">Pinned</string>
+    <string name="i18n.app.keyboard.clipboard.section_recent">Recent</string>
+    <string name="i18n.app.keyboard.clipboard.section_tips">Clipboard tips</string>
+    <string name="i18n.app.keyboard.clipboard.tip_copied">Copy text in any app and it will show up right here for you.</string>
+    <string name="i18n.app.keyboard.clipboard.tip_expiry">Pinned clips stay saved, while others clear in 1 hour.</string>
+    <string name="i18n.app.keyboard.clipboard.tip_long_press">Long-press a clip to pin or delete.</string>
+    <string name="i18n.app.keyboard.clipboard.tip_tap">Tap any clip to insert it.</string>
     <string name="i18n.app.keyboard.command_bar">Command Bar</string>
     <string name="i18n.app.keyboard.enter">Enter</string>
     <string name="i18n.app.keyboard.scribe_key">Scribe Key</string>

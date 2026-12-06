@@ -10257,6 +10257,90 @@
         }
       }
     },
+    "i18n.app.keyboard.clipboard.section_pinned" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Pinned"
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.section_recent" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Recent"
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.section_tips" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Clipboard tips"
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.tip_copied" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Copy text in any app and it will show up right here for you."
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.tip_expiry" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Pinned clips stay saved, while others clear in 1 hour."
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.tip_long_press" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Long-press a clip to pin or delete."
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.clipboard.tip_tap" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Tap any clip to insert it."
+          }
+        }
+      }
+    },
     "i18n.app.keyboard.command_bar" : {
       "comment" : "",
       "extractionState" : "stale",
