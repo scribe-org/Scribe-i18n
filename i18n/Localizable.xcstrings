@@ -5526,6 +5526,18 @@
         }
       }
     },
+    "i18n.app.about.legal.third_party.entry_roboto" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Roboto\n• Author: The Roboto Project Authors\n• License: OFL 1.1\n• Link: https://github.com/googlefonts/roboto-classic/blob/main/OFL.txt"
+          }
+        }
+      }
+    },
     "i18n.app.about.legal.third_party.entry_simple_keyboard" : {
       "comment" : "",
       "localizations" : {
