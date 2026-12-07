@@ -676,6 +676,12 @@
             "value" : "Legal"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "法的事項"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -829,6 +835,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Kebijakan privasi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "プライバシーポリシー"
           }
         },
         "kn" : {
@@ -1119,6 +1131,12 @@
             "value" : "Pasang keyboard"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボードをインストール"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -1352,6 +1370,12 @@
             "value" : "Unduh data"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "データをダウンロード"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -1457,6 +1481,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Bahasa Inggris"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "英語"
           }
         },
         "kn" : {
@@ -1566,6 +1596,12 @@
             "value" : "Bahasa Prancis"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "フランス語"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -1671,6 +1707,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Bahasa Jerman"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ドイツ語"
           }
         },
         "kn" : {
@@ -1849,6 +1891,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Bahasa Italia"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "イタリア語"
           }
         },
         "kn" : {
@@ -2035,6 +2083,12 @@
             "value" : "Bahasa Portugis"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ポルトガル語"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -2141,6 +2195,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Tutorial singkat"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クイックチュートリアル"
           }
         },
         "kn" : {
@@ -2250,6 +2310,12 @@
             "value" : "Bahasa Rusia"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ロシア語"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -2355,6 +2421,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Bahasa Spanyol"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "スペイン語"
           }
         },
         "kn" : {
@@ -2464,6 +2536,12 @@
             "value" : "Bahasa Swedia"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "スウェーデン語"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -2569,6 +2647,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Di sini kamu bisa mengetahui lebih banyak tentang Scribe dan komunitasnya."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ここから Scribe とそのコミュニティについて詳しく知ることができます。"
           }
         },
         "kn" : {
@@ -2678,6 +2762,12 @@
             "value" : "Lihat kode di GitHub"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "GitHub でコードを見る"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -2783,6 +2873,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Ikuti kami di Mastodon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Mastodon をフォローする"
           }
         },
         "kn" : {
@@ -2892,6 +2988,12 @@
             "value" : "Mengobrol dengan tim di Matrix"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Matrix でチームとチャットする"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -2997,6 +3099,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Bagikan Konjugasi Scribe"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe Conjugate を共有する"
           }
         },
         "kn" : {
@@ -3106,6 +3214,12 @@
             "value" : "Bagikan Scribe"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe を共有する"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -3211,6 +3325,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Komunitas"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "コミュニティ"
           }
         },
         "kn" : {
@@ -3320,6 +3440,12 @@
             "value" : "Kunjungi situs web Scribe"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe のウェブサイトを見る"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -3425,6 +3551,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Wikimedia dan Scribe"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Wikimedia と Scribe"
           }
         },
         "kn" : {
@@ -3534,6 +3666,12 @@
             "value" : "Bagaimana kami bekerjasama"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "私たちの協力のしかた"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -3639,6 +3777,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Gerakan Wikimedia menyediakan sumber daya yang bebas dan terbuka, termasuk Wikipedia beserta berbagai proyek pendampingnya. Scribe tidak akan mungkin terwujud tanpa kontribusi tak terhitung jumlahnya dari komunitas Wikimedia terhadap berbagai proyek yang mereka dukung."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ウィキメディア運動は、ウィキペディアとその多くの姉妹プロジェクトをはじめ、自由かつオープンなリソースを提供しています。Scribe は、ウィキメディア コミュニティが支援する数多くのプロジェクトへの多大な貢献なしには実現しませんでした。"
           }
         },
         "kn" : {
@@ -3748,6 +3892,12 @@
             "value" : "Secara khusus, Scribe memanfaatkan data dari komunitas data leksikografis Wikidata, serta data dari Wiktionary untuk setiap bahasa yang didukung oleh Scribe."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "特に Scribe は、ウィキデータの語彙データ コミュニティによるデータと、Scribe が対応する各言語のウィクショナリーのデータを利用しています。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -3853,6 +4003,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Wikidata adalah graf pengetahuan multibahasa yang disunting secara kolaboratif dan dikelola oleh Wikimedia Foundation. Wikidata menyediakan data yang dapat diakses secara bebas oleh siapa pun di bawah lisensi Creative Commons Public Domain (CC0). Scribe menggunakan data bahasa dari Wikidata untuk menyajikan informasi seperti konjugasi kata kerja, anotasi bentuk kata benda, bentuk jamak kata benda, dan berbagai fitur lainnya kepada pengguna."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ウィキデータは、ウィキメディア財団がホストする、共同編集による多言語のナレッジグラフです。クリエイティブ・コモンズ CC0 ライセンスの下で誰でも自由に利用できるデータを提供しています。Scribe はウィキデータの言語データを利用して、動詞の活用、名詞の属性注記、名詞の複数形などの多くの機能をユーザーに提供しています。"
           }
         },
         "kn" : {
@@ -3963,6 +4119,12 @@
             "value" : "Wiktionary adalah kamus daring multibahasa gratis yang dikelola oleh komunitas sukarelawan melalui kolaborasi terbuka dan sistem penyuntingan berbasis wiki. Scribe menggunakan data dari Wiktionary untuk menyediakan terjemahan bagi aplikasi papan ketik bahasa di Scribe."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ウィクショナリーは、ボランティアのコミュニティがオープンな協働とウィキによる編集システムを通じて維持している、多言語の無料オンライン辞書です。Scribe はウィクショナリーのデータを利用して、Scribe の言語キーボード アプリケーションに翻訳機能を提供しています。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -4069,6 +4231,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Scribe juga ingin menyampaikan terima kasih kepada Wikimedia Foundation dan Wikimedia Deutschland atas dukungan mereka melalui program penjangkauan pengembang serta undangan untuk mempresentasikan karya kami dalam berbagai acara gerakan Wikimedia."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "また Scribe は、開発者支援プログラムによる支援や、ウィキメディア運動のイベントでの発表の機会をくださったウィキメディア財団とウィキメディア・ドイツに感謝の意を表します。"
           }
         },
         "kn" : {
@@ -4178,6 +4346,12 @@
             "value" : "Laporkan masalah"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "バグを報告"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -4242,6 +4416,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{store} पेज खोलने के लिए कोई ब्राउज़र नहीं मिला"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{store} のページを開けるブラウザが見つかりません"
           }
         },
         "kn" : {
@@ -4310,6 +4490,12 @@
             "value" : "Nilai Konjugasi Scribe"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe Conjugate を評価"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -4376,6 +4562,12 @@
             "value" : "अमेज़न ऐपस्टोर पर हमें रेट करें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Amazon Appstore で評価する"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -4398,6 +4590,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "एफ-ड्रॉइड पर हमें रेट करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "F-Droid で評価する"
           }
         },
         "kn" : {
@@ -4424,6 +4622,12 @@
             "value" : "गैलेक्सी स्टोर पर हमें रेट करें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Galaxy Store で評価する"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -4446,6 +4650,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "गूगल प्ले स्टोर पर हमें रेट करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Google Play ストアで評価する"
           }
         },
         "kn" : {
@@ -4511,6 +4721,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Nilai Scribe"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe を評価"
           }
         },
         "kn" : {
@@ -4620,6 +4836,12 @@
             "value" : "Reset petunjuk aplikasi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリのヒントをリセット"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -4725,6 +4947,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Kirimi kami email"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "メールを送る"
           }
         },
         "kn" : {
@@ -4834,6 +5062,12 @@
             "value" : "Umpan balik dan dukungan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "フィードバックとサポート"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -4939,6 +5173,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Versi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "バージョン"
           }
         },
         "kn" : {
@@ -5048,6 +5288,12 @@
             "value" : "Menjaga kamu tetap aman"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "あなたの安全のために"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -5153,6 +5399,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Harap diperhatikan bahwa versi Bahasa Inggris dari kebijakan ini memiliki prioritas dibandingkan semua versi lainnya.\n\nPengembang Scribe (SCRIBE) membuat aplikasi iOS \"Scribe - Keyboard Bahasa\" (LAYANAN) sebagai aplikasi sumber terbuka. LAYANAN ini disediakan oleh SCRIBE tanpa biaya dan ditujukan untuk digunakan sebagaimana adanya.\n\nKebijakan privasi (KEBIJAKAN) digunakan untuk menginformasikan kepada pembaca kebijakan akan akses, pelacakan, pengumpulan, penyimpanan, penggunaan, dan pengungkapan informasi pribadi (INFORMASI PENGGUNA) dan penggunaan data (DATA PENGGUNA) untuk semua individu yang menggunakan LAYANAN ini (PENGGUNA).\n\nINFORMASI PENGGUNA secara khusus didefinisikan sebagai segala informasi yang berkaitan dengan PENGGUNA atau perangkat yang mereka gunakan untuk mengakses LAYANAN.\n\nDATA PENGGUNA secara khusus didefinisikan sebagai segala teks yang diketik atau tindakan yang dilakukan oleh PENGGUNA ketika menggunakan LAYANAN.\n\n1. Pernyataan Kebijakan\n\nLAYANAN ini tidak mengakses, melacak, mengumpulkan, menyimpan, menggunakan, atau membocorkan INFORMASI PENGGUNA atau DATA PENGGUNA apapun.\n\n2. Tidak Melacak\n\nPENGGUNA yang menghubungi SCRIBE untuk meminta agar INFORMASI PENGGUNA dan DATA PENGGUNA mereka tidak dilacak akan menerima salinan KEBIJAKAN ini beserta tautan ke seluruh kode sumber sebagai bukti bahwa pelacakan tidak dilakukan.\n\n3. Data Pihak Ketiga\n\nLayanan ini memanfaatkan data pihak ketiga. Semua data yang digunakan dalam pembuatan LAYANAN ini berasal dari sumber yang memperbolehkan penggunaan secara penuh sebagaimana dilakukan oleh LAYANAN. Secara khusus, data untuk LAYANAN ini berasal dari Wikidata, Wikipedia dan Unicode. Wikidata menyatakan, \"Semua data yang terstruktur di namespace utama, properti dan lexeme tersedia di bawah Lisensi Creative Commons CC0; teks di namespace lain tersedia di bawah Lisensi Creative Commons Attribution-Share Alike.\" Kebijakan yang menguraikan penggunaan data Wikidata dapat ditemukan di https://www.wikidata.org/wiki/Wikidata:Licensing. Wikipedia menyatakan bahwa data teks, tipe data yang digunakan oleh LAYANAN, \"… dapat digunakan di bawah ketentuan lisensi Creative Commons Attribution Share-Alike\". Kebijakan yang menguraikan penggunaan data Wikipedia bisa ditemukan di https://en.wikipedia.org/wiki/Wikipedia:Reusing_Wikipedia_content. Unicode menyedikan izin, \"… bebas biaya, untuk siapapun memperoleh salinan dari berkas data Unicode dan dokumentasi terkait (\"Berkas Data\") atau perangkat lunak Unicode dan dokumentasi terkait (\"Perangkat Lunak\") untuk mengelola Berkas Data atau Perangkat Lunak tanpa pembatasan…\" Kebijakan yang menguraikan penggunaan data Unicode bisa ditemukan di https://www.unicode.org/license.txt.\n\n4. Sumber Kode Pihak Ketiga\n\nLAYANAN ini berbasis pada kode pihak ketiga. Seluruh kode sumber yang digunakan dalam pembuatan LAYANAN ini berasal dari sumber yang mengizinkan penggunaannya secara penuh sebagaimana dilakukan oleh LAYANAN ini. Secara khusus, dasar dari proyek ini adalah proyek Custom Keyboard oleh Ethan Sarif-Kattan. Custom Keyboard dirilis di bawah lisensi MIT,lisensi ini tersedia di https://github.com/EthanSK/CustomKeyboard/blob/master/LICENSE.\n\n5. Layanan Pihak Ketiga\n\nLAYANAN ini menggunakan layanan pihak ketiga untuk memproses sebagian data pihak ketiga. Secara khusus, data telah diterjemahkan menggunakan model dari Hugging Face transformers. Layanan ini dilindungi oleh Lisensi Apache 2.0, yang menyatakan bahwa ia tersedia untuk penggunaan komersil, modifikasi, distribusi, penggunaan paten, dan penggunaan pribadi. Lisensi untuk layanan tersebut di atas dapat ditemukan di https://github.com/huggingface/transformers/blob/master/LICENSE.\n\n6. Tautan Pihak Ketiga\n\nLAYANAN ini mengandung tautan-tautan ke situs web eksternal. Jika PENGGUNA mengeklik tautan pihak ketiga, ia akan diarahkan ke sebuah situs web. Perlu dicatat bahwa situs web eksternal ini tidak dioperasikan oleh LAYANAN ini. Oleh karena itu, PENGGUNA sangat disarankan untuk membaca dan meninjau kebijakan privasi situs web tersebut. LAYANAN ini tidak memiliki kendali dan tidak bertanggung jawab atas konten, kebijakan privasi, atau praktik-praktik dari situs-situs atau layanan-layanan pihak ketiga.\n\n7. Gambar Pihak Ketiga\n\nLAYANAN ini berisi gambar-gambar yang dilindungi hak cipta oleh pihak ketiga. Secara khusus, aplikasi ini menyertakan salinan dari logo-logo GitHub, Inc dan Wikidata, terdaftar sebagai merek dagang oleh Wikimedia Foundation, Inc. Ketentuan penggunaan logo Github bisa ditemukan di https://github.com/logos, dan ketentuan untuk logo Wikidata bisa ditemukan di halaman Wikimedia berikut: https://foundation.wikimedia.org/wiki/Policy:Trademark_policy. LAYANAN ini menggunakan gambar-gambar berhak cipta sesuai dengan ketentuan tersebut, dengan satu-satunya pengecualian yaitu rotasi logo GitHub yang umum digunakan dalam komunitas open-source untuk menandakan adanya tautan ke situs web GitHub.\n\n8. Pemberitahuan Konten\n\nLAYANAN ini memperbolehkan PENGGUNA untuk mengakses konten linguistik (KONTEN). Sebagian dari KONTEN ini mungkin dianggap tidak pantas untuk anak-anak dan remaja di bawah umur. Mengakses KONTEN menggunakan LAYANAN dilakukan sedemikian rupa sehingga informasi tersebut tidak dapat diakses kecuali jika diketahui secara jelas. Secara khusus, PENGGUNA \"dapat\" menerjemahkan kata, mengkonjugasi kata kerja, dan mengakses fitur gramatikal lainnya dari KONTEN yang mungkin bersifat seksual, kekerasan, atau dengan cara lain yang tidak pantas. PENGGUNA \"tidak dapat\" menerjemahkan kata, mengkonjugasi kata kerja, dan mengakses fitur gramatikal lainnya dari KONTEN yang mungkin bersifat seksual, kekerasan, atau dengan cara lain yang tidak pantas jika mereka belum mengetahui tentang sifat dari KONTEN ini. SCRIBE tidak bertanggung jawab atas akses terhadap KONTEN tersebut.\n\n9. Perubahan\n\nKEBIJAKAN ini dapat berubah sewaktu-waktu. Perubahan pada KEBIJAKAN ini akan menggantikan semua ketentuan sebelumnya, dan jika dianggap penting, akan disampaikan dengan jelas dalam pembaruan LAYANAN berikutnya. SCRIBE menyarankan para PENGGUNA agar secara berkala memeriksa KEBIJAKAN ini demi mendapatkan informasi terkini mengenai praktik privasi kami serta membiasakan diri dengan perubahan yang mungkin berlaku.\n\n10. KONTAK\n\nJika kamu memiliki pertanyaan, kekhawatiran, atau saran terkait KEBIJAKAN ini, jangan ragu untuk mengunjungi https://github.com/scribe-org atau kontak SCRIBE di security[at]scri.be. Orang yang bertanggung jawab atas pertanyaan tersebut adalah Andrew Tavis McAllister.\n\n11.Tanggal Efektif\n\nKEBIJAKAN ini berlaku efektif sejak 24 Mei 2022."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "本ポリシーの英語版が、他のすべての言語版に優先して適用されます。\n\nScribe の開発者（SCRIBE）は、iOS アプリケーション「Scribe - Language Keyboards」（本サービス）をオープンソース アプリケーションとして開発しました。本サービスは SCRIBE が無償で提供するものであり、現状のまま利用することを想定しています。\n\n本プライバシー ポリシー（本ポリシー）は、本サービスを利用するすべての方（ユーザー）の個人情報（ユーザー情報）および利用データ（ユーザーデータ）へのアクセス、追跡、収集、保持、利用、開示に関する方針をお知らせするために定められています。\n\nユーザー情報とは、ユーザー自身またはユーザーが本サービスにアクセスするために使用するデバイスに関するすべての情報をいいます。\n\nユーザーデータとは、ユーザーが本サービスの利用中に入力したテキスト、または行った操作をいいます。\n\n1. ポリシー声明\n\n本サービスは、ユーザー情報またはユーザーデータにアクセス、追跡、収集、保持、利用、開示をいたしません。\n\n2. トラッキング拒否\n\n自身のユーザー情報およびユーザーデータが追跡されないことを希望して SCRIBE に連絡したユーザーには、追跡が行われていない証拠として、本ポリシーの写しとすべてのソース コードへのリンクが提供されます。\n\n3. サードパーティ データ\n\n本サービスはサードパーティのデータを利用しています。本サービスの作成に使用されたすべてのデータは、本サービスによる利用形態を完全に許諾するソースから取得しています。具体的には、本サービスのデータはウィキデータ、ウィキペディアおよびユニコードから取得しています。ウィキデータは「主要・プロパティ・語彙の各名前空間にあるすべての構造化データはクリエイティブ・コモンズ CC0 ライセンスの下で提供され、その他の名前空間のテキストはクリエイティブ・コモンズ 表示-継承ライセンスの下で提供される」と定めています。ウィキデータのデータ利用に関するポリシーは https://www.wikidata.org/wiki/Wikidata:Licensing で確認できます。ウィキペディアは、本サービスが利用するテキスト データについて「…クリエイティブ・コモンズ 表示-継承ライセンスの条件に従って利用できます」と定めています。ウィキペディアのデータ利用に関するポリシーは https://en.wikipedia.org/wiki/Wikipedia:Reusing_Wikipedia_content で確認できます。ユニコードは「…データ ファイルまたはソフトウェアの複製を取得したすべての方に対し、制限なくこれらを取り扱う権利を無償で許諾する…」と許諾しています。ユニコードのデータ利用に関するポリシーは https://www.unicode.org/license.txt で確認できます。\n\n4. サードパーティ ソースコード\n\n本サービスはサードパーティのコードを基盤としています。本サービスの作成に使用されたすべてのソース コードは、本サービスによる利用形態を完全に許諾するソースから取得しています。具体的には、本プロジェクトの基盤は Ethan Sarif-Kattan 氏による Custom Keyboard プロジェクトです。Custom Keyboard は MIT ライセンスの下で公開されており、そのライセンスは https://github.com/EthanSK/CustomKeyboard/blob/master/LICENSE で確認できます。\n\n5. サードパーティ サービス\n\n本サービスは、サードパーティ データの一部を処理するためにサードパーティのサービスを利用しています。具体的には、データの翻訳に Hugging Face transformers のモデルを使用しています。このサービスは Apache License 2.0 の下で提供されており、商用利用、改変、頒布、特許利用、私的利用が認められています。当該サービスのライセンスは https://github.com/huggingface/transformers/blob/master/LICENSE で確認できます。\n\n6. サードパーティ リンク\n\n本サービスには外部ウェブサイトへのリンクが含まれています。ユーザーがサードパーティのリンクをクリックすると、そのウェブサイトへ移動します。これらの外部ウェブサイトは本サービスが運営するものではないため、ユーザーにはそれらのウェブサイトのプライバシー ポリシーを確認することを強くお勧めします。本サービスは、サードパーティのサイトやサービスのコンテンツ、プライバシー ポリシー、または運営方法を管理することもできず、一切の責任を負いません。\n\n7. サードパーティ 画像\n\n本サービスには第三者が著作権を保有する画像が含まれています。具体的には、本アプリには GitHub, Inc のロゴおよびウィキメディア財団の商標であるウィキデータのロゴのコピーが含まれています。GitHub ロゴの利用条件は https://github.com/logos で、ウィキデータ ロゴの条件はウィキメディアの次のページ https://foundation.wikimedia.org/wiki/Policy:Trademark_policy で確認できます。本サービスはこれらの基準に適合する形で著作権のある画像を使用しています。唯一の例外は、GitHub ウェブサイトへのリンクを示すためにオープンソース コミュニティで一般に行われている、GitHub ロゴの回転です。\n\n8. コンテンツに関する注意\n\n本サービスでは、ユーザーは言語コンテンツ（コンテンツ）にアクセスできます。このコンテンツの一部は、子供や法的な未成年者には不適切とみなされる可能性があります。本サービスを利用したコンテンツへのアクセスは、明示的に知られていない限り情報が利用できないような形で行われます。具体的には、ユーザーは単語の翻訳、動詞の活用、その他の文法的機能を通じて、性的・暴力的またはその他の性質上不適切とされるコンテンツに「アクセスできる」場合があります。ただし、そのようなコンテンツの性質をあらかじめ知らないユーザーは、それらに「アクセスできない」ものとします。SCRIBE は、そのようなコンテンツへのアクセスについて一切の責任を負いません。\n\n9. 変更\n\n本ポリシーは変更される場合があります。本ポリシーの更新は、過去のすべての版に置き換わるものであり、重要な変更と判断された場合には、本サービスの次回のアップデートで明確に告知されます。SCRIBE は、ユーザーが最新のプライバシー保護に関する情報を確認できるよう、本ポリシーを定期的に見直すことをお勧めします。\n\n10. お問い合わせ\n\n本ポリシーに関するご質問、懸念、提案がある場合は、https://github.com/scribe-org をご覧いただくか、SCRIBE まで security[at]scri.be でご連絡ください。これらのお問い合わせの責任者は Andrew Tavis McAllister です。\n\n11. 発効日\n\n本ポリシーは 2022 年 5 月 24 日に発効します。"
           }
         },
         "kn" : {
@@ -5262,6 +5514,12 @@
             "value" : "Lisensi pihak ketiga"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "サードパーティ ライセンス"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -5367,6 +5625,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Kode siapa yang kami gunakan"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "利用したコードの作者"
           }
         },
         "kn" : {
@@ -5476,6 +5740,12 @@
             "value" : "Custom Keyboard\n• Penulis: EthanSK\n• License: MIT\n• Link: https://github.com/EthanSK/CustomKeyboard/blob/master/LICENSE"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Custom Keyboard\n• 作者: EthanSK\n• ライセンス: MIT\n• リンク: https://github.com/EthanSK/CustomKeyboard/blob/master/LICENSE"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -5535,6 +5805,12 @@
             "state" : "",
             "value" : "Roboto\n• Author: The Roboto Project Authors\n• License: OFL 1.1\n• Link: https://github.com/googlefonts/roboto-classic/blob/main/OFL.txt"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Roboto\n• 作者: The Roboto Project Authors\n• ライセンス: OFL 1.1\n• リンク: https://github.com/googlefonts/roboto-classic/blob/main/OFL.txt"
+          }
         }
       }
     },
@@ -5593,6 +5869,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Simple Keyboard\n• Penulis: Simple Mobile Tools\n• License: GPL-3.0\n• Link: https://github.com/SimpleMobileTools/Simple-Keyboard/blob/main/LICENSE"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Simple Keyboard\n• 作者: Simple Mobile Tools\n• ライセンス: GPL-3.0\n• リンク: https://github.com/SimpleMobileTools/Simple-Keyboard/blob/main/LICENSE"
           }
         },
         "kn" : {
@@ -5703,6 +5985,12 @@
             "value" : "Pengembang Scribe (SCRIBE) membuat aplikasi iOS application \"Scribe - Language Keyboards\" (SERVICE) menggunakan kode pihak ketiga. Semua kode sumber yang digunakan dalam pembuatan LAYANAN ini berasal dari sumber yang memperbolehkan penggunaan sepenuhnya sesuai dengan cara yang dilakukan oleh LAYANAN. Bagian ini mencantumkan semua kode sumber yang menjadi dasar LAYANAN serta lisensi yang sesuai dari masing-masing.\n\nBerikut adalah daftar semua kode sumber yang digunakan, penulis-penulis utama kode, lisensi yang digunakan pada saat penggunaan, dan tautan ke lisensi tersebut."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe の開発者（SCRIBE）は、サードパーティのコードを利用して iOS アプリケーション「Scribe - Language Keyboards」（本サービス）を開発しました。本サービスの作成に使用されたすべてのソース コードは、本サービスによる利用形態を完全に許諾するソースから取得しています。このセクションでは、本サービスの基盤となったソース コードと、それぞれに適用されるライセンスを一覧で示します。\n\n以下は、使用されたすべてのソース コード、コードの主な作者、使用時点でのライセンス、およびライセンスへのリンクの一覧です。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -5768,6 +6056,12 @@
             "state" : "",
             "value" : "इसके अतिरिक्त, यह SERVICE Helium314 के aosp-dictionaries प्रोजेक्ट से प्राप्त वर्ड-प्रेडिक्शन डिक्शनरी को शामिल करता है, जो https://codeberg.org/Helium314/aosp-dictionaries पर उपलब्ध है। ये डिक्शनरी खुले लाइसेंस वाली शब्द-सूचियों से संकलित की गई हैं; इस SERVICE द्वारा उपयोग की जाने वाली विशिष्ट सूचियाँ मुख्य रूप से Creative Commons Attribution 4.0 License (CC BY 4.0) के अंतर्गत जारी की गई हैं, जिनके प्रत्येक भाषा के पूर्ण स्रोत और लाइसेंस विवरण उस प्रोजेक्ट की README में सूचीबद्ध हैं। संकलित डिक्शनरी फ़ाइलें स्वयं GNU General Public License v3.0 (GPL-3.0) के अंतर्गत वितरित की जाती हैं, जो https://codeberg.org/Helium314/aosp-dictionaries/src/branch/main/LICENSE पर उपलब्ध है।"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "さらに、本サービスは Helium314 氏の aosp-dictionaries プロジェクト（https://codeberg.org/Helium314/aosp-dictionaries）をソースとする単語予測辞書をバンドルしています。これらの辞書はオープン ライセンスの単語リストからコンパイルされたものであり、本サービスが使用するリストは主にクリエイティブ・コモンズ 表示 4.0 ライセンス（CC BY 4.0）の下で公開されており、言語ごとのソースとライセンスの詳細は同プロジェクトの README に記載されています。コンパイル済みの辞書ファイル自体は GNU General Public License v3.0（GPL-3.0）の下で頒布されており、https://codeberg.org/Helium314/aosp-dictionaries/src/branch/main/LICENSE で確認できます。"
+          }
         }
       }
     },
@@ -5785,6 +6079,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "इस SERVICE द्वारा उपयोग किया जाने वाला वर्ड-प्रेडिक्शन और ऑटोकम्प्लीट इंजन Helium314 के HeliBoard के डिक्शनरी इंजन पर आधारित है, जो स्वयं Android Open Source Project (AOSP) LatinIME कीबोर्ड से व्युत्पन्न है। HeliBoard को GPL-3.0 लाइसेंस के तहत जारी किया गया है, जो https://github.com/Helium314/HeliBoard/blob/main/LICENSE पर उपलब्ध है।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "本サービスが使用する単語予測および自動補完エンジンは、Helium314 氏による HeliBoard の辞書エンジンを基盤としています。HeliBoard 自体は Android Open Source Project（AOSP）の LatinIME キーボードに由来します。HeliBoard は GPL-3.0 ライセンスの下で公開されており、そのライセンスは https://github.com/Helium314/HeliBoard/blob/main/LICENSE で確認できます。"
           }
         },
         "kn" : {
@@ -5850,6 +6150,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Tentang"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "このアプリについて"
           }
         },
         "kn" : {
@@ -5918,6 +6224,12 @@
             "value" : "अबाउट टैब पर जाएं।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "「このアプリについて」タブへ移動します。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -5942,6 +6254,12 @@
             "value" : "वापस"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "戻る"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -5964,6 +6282,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "साफ़ करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリア"
           }
         },
         "kn" : {
@@ -6386,6 +6710,12 @@
             "value" : "Pilih tense"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "時制を選択"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6492,6 +6822,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pilih konjugasi di bawah"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "以下から活用形を選択してください。"
           }
         },
         "kn" : {
@@ -6650,6 +6986,12 @@
             "value" : "Baru saja dikonjugasi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "最近の活用"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6756,6 +7098,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Konjugasi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "活用"
           }
         },
         "kn" : {
@@ -6914,6 +7262,12 @@
             "value" : "Cari kata kerja"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "動詞を検索"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7020,6 +7374,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Konjugasi kata kerja"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "動詞の活用"
           }
         },
         "kn" : {
@@ -7345,6 +7705,12 @@
             "value" : "Tambahkan data baru untuk Konjugasi Scribe."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe Conjugate に新しいデータを追加します。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7451,6 +7817,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Unduh data kata kerja"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "動詞データをダウンロード"
           }
         },
         "kn" : {
@@ -7560,6 +7932,12 @@
             "value" : "Unduh data untuk mulai mengkonjugasi!"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "活用を始めるにはデータをダウンロードしてください！"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7665,6 +8043,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Data kata kerja"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "動詞データ"
           }
         },
         "kn" : {
@@ -7774,6 +8158,12 @@
             "value" : "Tambahkan data baru untuk keyboard Scribe."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe キーボードに新しいデータを追加します。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7881,6 +8271,12 @@
             "value" : "Unduh data keyboard"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボード データをダウンロード"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7986,6 +8382,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Data bahasa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "言語データ"
           }
         },
         "kn" : {
@@ -8142,6 +8544,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Semua bahasa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "すべての言語"
           }
         },
         "kn" : {
@@ -8386,6 +8794,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pilih data yang ingin diunduh"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ダウンロードするデータを選択"
           }
         },
         "kn" : {
@@ -8712,6 +9126,12 @@
             "value" : "Perbarui data"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "更新"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -8817,6 +9237,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Periksa data baru"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "新しいデータを確認する"
           }
         },
         "kn" : {
@@ -8926,6 +9352,12 @@
             "value" : "Perbarui data secara rutin"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "定期的にデータを更新する"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9031,6 +9463,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Ikuti petunjuk di bawah untuk memasang keyboard Scribe di perangkatmu."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "以下の手順に従って、Scribe キーボードをデバイスにインストールしてください。"
           }
         },
         "kn" : {
@@ -9141,6 +9579,12 @@
             "value" : "Buka pengaturan keyboard"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボード設定を開く"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9248,6 +9692,12 @@
             "value" : "Keyboard"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボード"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9353,6 +9803,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Buka pengaturan Scribe"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe の設定を開く"
           }
         },
         "kn" : {
@@ -9463,6 +9919,12 @@
             "value" : "Saat mengetik, tekan {globe_icon}/{keyboard_icon} untuk memilih keyboard (atau tekan dan tahan {mic_icon} di beberapa perangkat)"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "入力時に {globe_icon}/{keyboard_icon} を押してキーボードを選択できます（一部のデバイスでは {mic_icon} を長押しします）。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9568,6 +10030,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pilih"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "選択する"
           }
         },
         "kn" : {
@@ -9677,6 +10145,12 @@
             "value" : "Aktifkan keyboard yang ingin kamu gunakan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "使用するキーボードを有効にする"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9782,6 +10256,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Saat mengetik, tekan"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "入力時に以下を押す"
           }
         },
         "kn" : {
@@ -9891,6 +10371,12 @@
             "value" : "untuk memilih keyboard"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボードを選択できます。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9996,6 +10482,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Instalasi Keyboard"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボードのインストール"
           }
         },
         "kn" : {
@@ -10121,6 +10613,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Instalasi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "インストール"
           }
         },
         "kn" : {
@@ -11040,6 +11538,12 @@
             "value" : "Pengaturan aplikasi dan keyboard bahasa yang terpasang bisa ditemukan di sini."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリの設定とインストール済みの言語キーボードはここにあります。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11148,6 +11652,12 @@
             "value" : "Anotasi saran/pelengkapan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "候補の属性注記"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11254,6 +11764,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Garis bawahi saran dan pelengkapan kata untuk menunjukkan gender saat kamu mengetik."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "入力時に性別によって異なる単語が候補として表示されるとき、その単語に下線を引いて性別を示します。"
           }
         },
         "kn" : {
@@ -11411,6 +11927,12 @@
             "value" : "Saran emoji otomatis"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "絵文字の候補表示"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11516,6 +12038,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Aktifkan saran dan penyelesaian emoji untuk mengetik yang lebih ekspresif."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "より表現豊かな入力のために、絵文字の候補と補完をオンにします。"
           }
         },
         "kn" : {
@@ -11626,6 +12154,12 @@
             "value" : "Warna kulit emoji default"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "絵文字の肌の色調の既定値"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11732,6 +12266,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Atur warna kulit default untuk saran otomatis dan pelengkapan emoji."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "絵文字の自動候補と補完に使用する肌の色調の既定値を設定します。"
           }
         },
         "kn" : {
@@ -11842,6 +12382,12 @@
             "value" : "Warna kulit yang digunakan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "使用する肌の色調"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11947,6 +12493,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Tekan dan tahan tombol hapus untuk menghapus per kata"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "削除キーの長押しで単語ごとに削除"
           }
         },
         "kn" : {
@@ -12056,6 +12608,12 @@
             "value" : "Hapus teks kata demi kata saat tombol hapus ditekan dan ditahan."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "削除キーを長押しすると、テキストが単語単位で削除されます。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -12163,6 +12721,12 @@
             "value" : "Spasi dua kali = titik"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "スペース2回で句点を入力"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -12268,6 +12832,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Secara otomatis menambahkan tanda titik jika tombol spasi ditekan dua kali."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "スペース キーを 2 回押すと、自動的に句点が挿入されます。"
           }
         },
         "kn" : {
@@ -12402,6 +12972,12 @@
             "value" : "Tahan untuk karakter alternatif"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "長押しで代替文字を入力"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -12508,6 +13084,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pilih karakter alternatif dengan menekan tombol dan menggesernya ke karakter yang diinginkan."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーを押したまま目的の文字へドラッグして、代替文字を選択します。"
           }
         },
         "kn" : {
@@ -12618,6 +13200,12 @@
             "value" : "Tampilkan pop-up saat tombol ditekan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キー押下時にポップアップを表示"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -12724,6 +13312,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Menampilkan pop-up saat tombol ditekan."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーを押したときに、そのキーのポップアップを表示します。"
           }
         },
         "kn" : {
@@ -12834,6 +13428,12 @@
             "value" : "Hapus spasi di sekitar tanda baca"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "句読点の前のスペースを削除"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -12942,6 +13542,12 @@
             "value" : "Menghilangkan spasi berlebih sebelum tanda baca."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "句読点の前の不要なスペースを削除します。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -13047,6 +13653,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Fungsionalitas"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "機能"
           }
         },
         "kn" : {
@@ -13259,6 +13871,12 @@
             "value" : "Getar saat tombol ditekan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キー操作のバイブレーション"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -13365,6 +13983,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Buat perangkat bergetar saat tombol ditekan."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーを入力したときにデバイスが振動するようにします。"
           }
         },
         "kn" : {
@@ -13475,6 +14099,12 @@
             "value" : "Simbol mata uang default"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "通貨記号の既定値"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -13581,6 +14211,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pilih simbol mata uang yang ingin ditampilkan di tombol angka."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "数字キーに表示する通貨記号を選択してください。"
           }
         },
         "kn" : {
@@ -13691,6 +14327,12 @@
             "value" : "Simbol untuk tombol 123"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "数字キーの記号"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -13797,6 +14439,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Default keyboard"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボード レイアウト"
           }
         },
         "kn" : {
@@ -13907,6 +14555,12 @@
             "value" : "Pilih layout keyboard sesuai preferensi mengetik dan kebutuhan bahasamu."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "お好みや言語の必要に合わせてキーボード レイアウトを選択してください。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -14013,6 +14667,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Layout yang digunakan"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "適用するレイアウト"
           }
         },
         "kn" : {
@@ -14122,6 +14782,12 @@
             "value" : "Nonaktifkan karakter aksen"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アクセント付き文字を無効化"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -14227,6 +14893,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Sembunyikan karakter beraksen pada keyboard utama."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "既定のキーボード レイアウトからアクセント付き文字のキーを削除します。"
           }
         },
         "kn" : {
@@ -14336,6 +15008,12 @@
             "value" : "Titik dan koma di ABC"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "既定キーボードに句点とコンマを配置"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -14441,6 +15119,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Sertakan tombol titik dan koma pada keyboard utama untuk kemudahan mengetik."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "入力の利便性のため、既定のキーボードに句点とコンマのキーを含めます。"
           }
         },
         "kn" : {
@@ -14550,6 +15234,12 @@
             "value" : "Tata Letak Keyboard"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "レイアウト"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -14655,6 +15345,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pilih keyboard terpasang"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "インストール済みキーボードを選択"
           }
         },
         "kn" : {
@@ -14840,6 +15536,12 @@
             "value" : "Pilih bahasa"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "言語を選択"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -14945,6 +15647,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Ubah bahasa untuk diterjemahkan dari."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "翻訳先の言語を変更します。"
           }
         },
         "kn" : {
@@ -15054,6 +15762,12 @@
             "value" : "Apa bahasa asalnya"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "翻訳元の言語はどれですか"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -15159,6 +15873,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Bahasa terjemahan"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "翻訳言語"
           }
         },
         "kn" : {
@@ -15268,6 +15988,12 @@
             "value" : "Bahasa asal terjemahan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "翻訳する言語"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -15373,6 +16099,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Mode gelap"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ダークモード"
           }
         },
         "kn" : {
@@ -15482,6 +16214,12 @@
             "value" : "Aktifkan mode gelap untuk tampilan aplikasi."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリの表示をダークモードに切り替えます。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -15589,6 +16327,12 @@
             "value" : "Bahasa aplikasi"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリの言語"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -15694,6 +16438,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Ubah bahasa yang digunakan pada aplikasi Scribe"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe アプリで使用する言語を変更します。"
           }
         },
         "kn" : {
@@ -15804,6 +16554,12 @@
             "value" : "Pilih bahasa untuk tampilan teks aplikasi. "
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリで使用する言語を選択"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -15909,6 +16665,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Kamu hanya memiliki satu bahasa yang terpasang di perangkatmu. Silakan pasang lebih banyak bahasa di Pengaturan dan kamu akan bisa memilih lokalisasi Scribe yang berbeda."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "現在デバイスにインストールされている言語は 1 つだけです。設定から追加の言語をインストールすると、Scribe のさまざまな地域化を選択できるようになります。"
           }
         },
         "kn" : {
@@ -16018,6 +16780,12 @@
             "value" : "Hanya satu bahasa perangkat"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "デバイスの言語が 1 つだけです。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -16123,6 +16891,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Kontras warna tinggi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "高いカラーコントラスト"
           }
         },
         "kn" : {
@@ -16232,6 +17006,12 @@
             "value" : "Tingkatkan kontras warna untuk kemudahan akses dan tampilan yang lebih jelas."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アクセシビリティを高めて見やすくするため、色のコントラストを強めます。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -16337,6 +17117,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Perbesar ukuran teks app"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリの文字サイズを拡大"
           }
         },
         "kn" : {
@@ -16446,6 +17232,12 @@
             "value" : "Perbesar ukuran teks agar lebih mudah dibaca."
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "読みやすくするため、メニューの文字サイズを大きくします。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -16551,6 +17343,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pengaturan aplikasi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリ設定"
           }
         },
         "kn" : {
@@ -16738,6 +17536,12 @@
             "value" : "Pengaturan"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "設定"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -16867,6 +17671,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pengaturan Terjemahan"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "翻訳"
           }
         },
         "kn" : {
