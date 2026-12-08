@@ -7648,6 +7648,18 @@
         }
       }
     },
+    "i18n.app.download.error.update_check_failed" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Could not check for updates. Please try again."
+          }
+        }
+      }
+    },
     "i18n.app.download.menu_option.conjugate_description" : {
       "comment" : "",
       "localizations" : {
@@ -8622,6 +8634,18 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{language} ದತ್ತಾಂಶ ಇತ್ತೀಚಿನದ್ದಾಗಿದೆ"
+          }
+        }
+      }
+    },
+    "i18n.app.download.menu_ui.download_data.checking_updates" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Checking for updates..."
           }
         }
       }
