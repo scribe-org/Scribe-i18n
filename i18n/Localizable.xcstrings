@@ -6334,6 +6334,18 @@
         }
       }
     },
+    "i18n.app.accessibility.globe_icon" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "globe icon"
+          }
+        }
+      }
+    },
     "i18n.app.accessibility.go_to_chapter" : {
       "comment" : "",
       "extractionState" : "stale",
@@ -6358,6 +6370,18 @@
         }
       }
     },
+    "i18n.app.accessibility.keyboard_icon" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "keyboard icon"
+          }
+        }
+      }
+    },
     "i18n.app.accessibility.leading_icon" : {
       "comment" : "",
       "extractionState" : "stale",
@@ -6378,6 +6402,18 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ಪ್ರಮುಖ ಐಕಾನ್"
+          }
+        }
+      }
+    },
+    "i18n.app.accessibility.mic_icon" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "microphone icon"
           }
         }
       }
