@@ -35,6 +35,12 @@
             "value" : "परिचय"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe について"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -95,6 +101,12 @@
             "value" : "एंड्रॉइड चेंजलॉग"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Android の変更履歴"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -141,6 +153,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "उपलब्ध डेटा"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "利用可能なデータ"
           }
         },
         "kn" : {
@@ -191,6 +209,12 @@
             "value" : "ब्लॉग पोस्ट"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ブログ記事"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -239,6 +263,12 @@
             "value" : "चेंजलॉग"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "変更履歴"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -281,6 +311,12 @@
             "value" : "कॉन्जुगेट ऐप्स"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "活用アプリ"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -321,6 +357,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "इन्फ्रास्ट्रक्चर"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "データ抽出"
           }
         },
         "kn" : {
@@ -383,6 +425,12 @@
             "value" : "डेटा सर्वर"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "データサーバー"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -429,6 +477,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "छाप"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "運営者情報"
           }
         },
         "kn" : {
@@ -491,6 +545,12 @@
             "value" : "आईओएस चेंजलॉग"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "iOS の変更履歴"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -531,6 +591,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "कीबोर्ड ऐप्स"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボードアプリ"
           }
         },
         "kn" : {
@@ -585,6 +651,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "और जानें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "詳しく見る"
           }
         },
         "kn" : {
@@ -760,6 +832,12 @@
             "value" : "हमारा समुदाय"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "コミュニティ"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -933,6 +1011,12 @@
             "value" : "Scribe का समर्थन करें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe を支援"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -979,6 +1063,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "समर्थक"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "サポーター"
           }
         },
         "kn" : {
@@ -1039,6 +1129,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ट्रेडमार्क नीति"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "商標ポリシー"
           }
         },
         "kn" : {
@@ -1197,6 +1293,12 @@
             "value" : "Check"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "確認"
+          }
+        },
         "ml" : {
           "stringUnit" : {
             "state" : "",
@@ -1219,6 +1321,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "सभी साफ़ करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "すべて消去"
           }
         },
         "kn" : {
@@ -1251,6 +1359,12 @@
             "value" : "पुष्टि"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ご確認"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -1281,6 +1395,12 @@
             "value" : "हटाएं"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "削除"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -1309,6 +1429,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "डाउनलोड करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ダウンロード"
           }
         }
       }
@@ -1781,6 +1907,12 @@
             "value" : "संकेत"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ヒント"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -1814,6 +1946,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "इंडोनेशियाई"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "インドネシア語"
           }
         },
         "kn" : {
@@ -1971,6 +2109,12 @@
             "value" : "आपके पास कोई Scribe कीबोर्ड इंस्टॉल नहीं है। कृपया एक Scribe कीबोर्ड इंस्टॉल करने के लिए नीचे दिए गए \"कीबोर्ड इंस्टॉल करें\" बटन पर क्लिक करें और फिर आवश्यक डेटा डाउनलोड करने के लिए वापस आएं।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "現在、Scribe キーボードがインストールされていません。下の「キーボードをインストール」ボタンを押して Scribe キーボードをインストールしてから、必要なデータをダウンロードしてください。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -2010,6 +2154,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "नॉर्वेजियन"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ノルウェー語"
           }
         },
         "kn" : {
@@ -6314,6 +6464,12 @@
             "value" : "संयोजन कॉपी करें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "活用形をコピー"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6331,6 +6487,12 @@
             "state" : "",
             "value" : "Expand tenses"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "時制を展開"
+          }
         }
       }
     },
@@ -6342,6 +6504,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "globe icon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "地球儀アイコン"
           }
         }
       }
@@ -6362,6 +6530,12 @@
             "value" : "{title} पर जाएं"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{title} へ移動"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6378,6 +6552,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "keyboard icon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボード アイコン"
           }
         }
       }
@@ -6398,6 +6578,12 @@
             "value" : "अग्रणी आइकन"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "先頭のアイコン"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6415,6 +6601,12 @@
             "state" : "",
             "value" : "microphone icon"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "マイク アイコン"
+          }
         }
       }
     },
@@ -6426,6 +6618,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Play button"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "再生ボタン"
           }
         },
         "kn" : {
@@ -6452,6 +6650,12 @@
             "value" : "दायां तीर"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "右矢印"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6476,6 +6680,12 @@
             "value" : "खोजें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "検索"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6492,6 +6702,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Trailing icon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "末尾のアイコン"
           }
         }
       }
@@ -6510,6 +6726,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Wikimedia लोगो"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ウィキメディアのロゴ"
           }
         },
         "kn" : {
@@ -6536,6 +6758,12 @@
             "value" : "क्लिपबोर्ड खाली है"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードは空です"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6558,6 +6786,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "क्लिपबोर्ड बंद करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードを閉じる"
           }
         },
         "kn" : {
@@ -6584,6 +6818,12 @@
             "value" : "क्लिपबोर्ड पर कॉपी किया गया"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードにコピーしました"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6606,6 +6846,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "क्लिपबोर्ड पर कॉपी करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードにコピー"
           }
         },
         "kn" : {
@@ -6632,6 +6878,12 @@
             "value" : "क्लिपबोर्ड"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボード"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6656,6 +6908,12 @@
             "value" : "क्रिया संयुग्मन शुरू करने के लिए नीचे दिए गए मेनू से क्रिया डेटा डाउनलोड करें।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "下のメニューから動詞データをダウンロードすると、動詞の活用を始められます。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6678,6 +6936,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "सभी काल"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "すべての時制"
           }
         },
         "kn" : {
@@ -6932,6 +7196,12 @@
             "value" : "डेटा Wikidata में मौजूद नहीं है"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "データがウィキデータにありません"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -6954,6 +7224,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "संयोजन तालिकाएं लोड हो रही हैं..।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "活用表を読み込み中..."
           }
         },
         "kn" : {
@@ -7208,6 +7484,12 @@
             "value" : "कॉन्जुगेट टैब पर जाएं।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "「活用」タブへ移動します。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7230,6 +7512,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "डेटा Wikidata में नहीं है"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ウィキデータにデータがありません"
           }
         },
         "kn" : {
@@ -7484,6 +7772,12 @@
             "value" : "डेटाबेस त्रुटि: {error}"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "データベース エラー: {error}"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7506,6 +7800,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "डिकोडिंग विफल: {error}"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "デコードに失敗しました: {error}"
           }
         },
         "kn" : {
@@ -7532,6 +7832,12 @@
             "value" : "डाउनलोड विफल: {error}"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ダウンロードに失敗しました: {error}"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7554,6 +7860,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "अमान्य सर्वर प्रतिक्रिया"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "サーバーからの応答が不正です"
           }
         },
         "kn" : {
@@ -7580,6 +7892,12 @@
             "value" : "अमान्य URL"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "URL が不正です"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7602,6 +7920,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "नेटवर्क त्रुटि: {error}"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ネットワーク エラー: {error}"
           }
         },
         "kn" : {
@@ -7628,6 +7952,12 @@
             "value" : "इंटरनेट कनेक्शन नहीं है। कृपया कनेक्ट करें और फिर से प्रयास करें।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "インターネットに接続されていません。接続してからもう一度お試しください。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7650,6 +7980,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "सर्वर त्रुटि: {code}"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "サーバー エラー: {code}"
           }
         },
         "kn" : {
@@ -7676,6 +8012,12 @@
             "value" : "डाउनलोड का समय समाप्त हो गया"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ダウンロードがタイムアウトしました"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -7692,6 +8034,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Could not check for updates. Please try again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "更新を確認できませんでした。もう一度お試しください。"
           }
         }
       }
@@ -8504,6 +8852,12 @@
             "value" : "{language} संयोजन डेटा अद्यतित है"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{language} の活用データは最新です"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -8526,6 +8880,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{language} संयोजन डेटा सफलतापूर्वक डाउनलोड हो गया!"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{language} の活用データをダウンロードしました！"
           }
         },
         "kn" : {
@@ -8666,6 +9026,12 @@
             "value" : "{language} डेटा अद्यतित है"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{language} のデータは最新です"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -8683,6 +9049,12 @@
             "state" : "",
             "value" : "Checking for updates..."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "更新を確認しています..."
+          }
         }
       }
     },
@@ -8695,6 +9067,12 @@
             "state" : "",
             "value" : "Are you sure you want to delete {language} data?"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{language} のデータを削除してもよろしいですか？"
+          }
         }
       }
     },
@@ -8706,6 +9084,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{language} data deleted successfully"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{language} のデータを削除しました"
           }
         }
       }
@@ -8724,6 +9108,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{language} डेटा सफलतापूर्वक डाउनलोड हो गया!"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{language} のデータをダウンロードしました！"
           }
         },
         "kn" : {
@@ -8761,6 +9151,12 @@
             "value" : "डाउनलोड हो रहा है"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ダウンロード中"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -8789,6 +9185,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "अद्यतित है!"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "すでに最新です！"
           }
         },
         "kn" : {
@@ -8939,6 +9341,12 @@
             "value" : "अद्यतित"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "最新"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -8975,6 +9383,12 @@
             "value" : "अपडेट करें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "更新"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9002,6 +9416,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "सभी अपडेट करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "すべて更新"
           }
         },
         "kn" : {
@@ -9039,6 +9459,12 @@
             "value" : "भाषा बदलें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "言語を変更"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -9072,6 +9498,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "आप जो डेटा डाउनलोड करेंगे, वह आपको {source_language} से {target_language} में अनुवाद करने में सक्षम बनाएगा। क्या आप वह भाषा बदलना चाहते हैं जिससे आप अनुवाद करेंगे?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ダウンロードするデータを使うと、{source_language} から {target_language} への翻訳ができるようになります。翻訳元の言語を変更しますか？"
           }
         },
         "kn" : {
@@ -9113,6 +9545,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{source_language} का उपयोग करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{source_language} を使う"
           }
         },
         "kn" : {
@@ -10610,6 +11048,12 @@
             "value" : "the Select Keyboard icon"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボードを選択するアイコン"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -10747,6 +11191,12 @@
             "value" : "इंस्टॉलेशन टैब पर जाएं।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "「インストール」タブへ移動します。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -10771,6 +11221,12 @@
             "value" : "कीबोर्ड प्रकार बदलें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボードの種類を変更"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -10788,6 +11244,12 @@
             "state" : "",
             "value" : "Clipboard is off"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードはオフです"
+          }
         }
       }
     },
@@ -10799,6 +11261,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Enable the clipboard to save and paste copied text across apps."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードをオンにすると、アプリをまたいでコピーしたテキストを保存して貼り付けられます。"
           }
         }
       }
@@ -10812,6 +11280,12 @@
             "state" : "",
             "value" : "Turn on clipboard"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードをオンにする"
+          }
         }
       }
     },
@@ -10823,6 +11297,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pinned"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ピン留め"
           }
         }
       }
@@ -10836,6 +11316,12 @@
             "state" : "",
             "value" : "Recent"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "最近"
+          }
         }
       }
     },
@@ -10847,6 +11333,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Clipboard tips"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップボードのヒント"
           }
         }
       }
@@ -10860,6 +11352,12 @@
             "state" : "",
             "value" : "Copy text in any app and it will show up right here for you."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "どのアプリでもテキストをコピーすると、ここに表示されます。"
+          }
         }
       }
     },
@@ -10871,6 +11369,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pinned clips stay saved, while others clear in 1 hour."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ピン留めしたクリップは保存され、それ以外は 1 時間で消去されます。"
           }
         }
       }
@@ -10884,6 +11388,12 @@
             "state" : "",
             "value" : "Long-press a clip to pin or delete."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップを長押しすると、ピン留めや削除ができます。"
+          }
         }
       }
     },
@@ -10895,6 +11405,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Tap any clip to insert it."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "クリップをタップすると、その内容が入力されます。"
           }
         }
       }
@@ -10915,6 +11431,12 @@
             "value" : "कमांड बार"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "コマンドバー"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -10928,6 +11450,12 @@
       "extractionState" : "stale",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Enter"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "",
             "value" : "Enter"
@@ -10951,6 +11479,12 @@
             "value" : "Scribe की"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe キー"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -10964,6 +11498,12 @@
       "extractionState" : "stale",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Shift"
+          }
+        },
+        "ja" : {
           "stringUnit" : {
             "state" : "",
             "value" : "Shift"
@@ -10985,6 +11525,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "सुझाव"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "候補"
           }
         },
         "kn" : {
@@ -11011,6 +11557,12 @@
             "value" : "ट्यूटोरियल अध्याय"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "チュートリアルの章"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11033,6 +11585,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "यह त्वरित ट्यूटोरियल आपको दिखाएगा कि आप अपनी दूसरी भाषा में लिखने में सहायता के लिए Scribe का उपयोग कैसे करें।\n\nटाइप करते समय {globe_icon}/{keyboard_icon} दबाकर सुनिश्चित करें कि आपने वांछित Scribe कीबोर्ड चुना है (या कुछ डिवाइस पर {mic_icon} को दबाकर रखें)।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "このクイックチュートリアルでは、第二言語での文章作成を Scribe がどう支援するかを紹介します。\n\n入力時に {globe_icon}/{keyboard_icon} を押して、目的の Scribe キーボードを選択してください（一部のデバイスでは {mic_icon} を長押しします）。"
           }
         },
         "kn" : {
@@ -11059,6 +11617,12 @@
             "value" : "यह त्वरित ट्यूटोरियल आपको दिखाएगा कि आप अपनी दूसरी भाषा में लिखने में सहायता के लिए Scribe का उपयोग कैसे करें।\n\nटाइप करते समय {globe_icon} दबाकर सुनिश्चित करें कि आपने वांछित Scribe कीबोर्ड चुना है।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "このクイックチュートリアルでは、第二言語での文章作成を Scribe がどう支援するかを紹介します。\n\n入力時に {globe_icon} を押して、目的の Scribe キーボードを選択してください。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11081,6 +11645,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ट्यूटोरियल समाप्त करें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "チュートリアルを終了"
           }
         },
         "kn" : {
@@ -11107,6 +11677,12 @@
             "value" : "अगला"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "次へ"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11129,6 +11705,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "गैर-Scribe कीबोर्ड"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe 以外のキーボード"
           }
         },
         "kn" : {
@@ -11155,6 +11737,12 @@
             "value" : "थोड़ा और प्रयास करें! {expected_word} लिखें।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "おしい！{expected_word} と入力してみましょう。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11177,6 +11765,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "संज्ञा एनोटेशन"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "名詞の属性注記"
           }
         },
         "kn" : {
@@ -11203,6 +11797,12 @@
             "value" : "शब्द \"{mother_word}\" लिखें। कीबोर्ड की ऊपरी पट्टी पर दिखाई देने वाले शब्द सुझावों पर ध्यान दें।\n\nफिर, स्पेस दबाएं। आपको कीबोर्ड की ऊपरी पट्टी पर शब्द का जेंडर टैग दिखाई देगा – इस मामले में {mother_gender} के लिए \"{mother_tag}\"।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "「{mother_word}」という単語を入力してください。キーボード上部のバーに単語の候補が表示されることに注目してください。\n\n次にスペースを押すと、キーボード上部のバーにその単語の性別タグが表示されます。この場合は {mother_gender} の「{mother_tag}」です。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11225,6 +11825,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "अब \"{father_word}\" शब्द लिखें और फिर स्पेस दबाएँ। {father_gender} के लिए जेंडर टैग \"{father_tag}\" होगा।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "次に「{father_word}」という単語を入力してスペースを押してください。性別タグは {father_gender} の「{father_tag}」になります。"
           }
         },
         "kn" : {
@@ -11251,6 +11857,12 @@
             "value" : "{language} के लिए संज्ञा एनोटेशन उपलब्ध नहीं है क्योंकि संज्ञाओं में लिंग नहीं होते हैं। कृपया अगले ट्यूटोरियल पर आगे बढ़ें।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "名詞に性がないため、{language} では名詞の属性注記を利用できません。次のチュートリアルに進んでください。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11273,6 +11885,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "संज्ञा बहुवचन"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "名詞の複数形"
           }
         },
         "kn" : {
@@ -11299,6 +11917,12 @@
             "value" : "Scribe Wikidata में मौजूद किसी भी संज्ञा का बहुवचन आसानी से खोज सकता है। अपने कीबोर्ड के ऊपर-बाएं कोने में पेंसिल जैसी Scribe key पर टैप करें, और {plural} चुनें।\n\nफिर वह संज्ञा लिखें जिसका आप बहुवचन चाहते हैं, ▶ दबाएं, और बहुवचन आपको वापस मिल जाएगा।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe は、ウィキデータにある名詞の複数形を簡単に見つけられます。キーボード左上の鉛筆のような Scribe キーをタップして、{plural} を選択してください。\n\n複数形を知りたい名詞を入力して ▶ を押すと、複数形が表示されます。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11321,6 +11945,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{language} के लिए संज्ञा बहुवचन उपलब्ध नहीं है क्योंकि संज्ञाओं में व्याकरणिक वचन नहीं होता। कृपया अगले ट्यूटोरियल पर आगे बढ़ें।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "名詞に文法上の数の区別がないため、{language} では名詞の複数形を利用できません。次のチュートリアルに進んでください。"
           }
         },
         "kn" : {
@@ -11347,6 +11977,12 @@
             "value" : "Scribe कीबोर्ड चुनने के लिए {globe_icon}/{keyboard_icon} दबाएं (या कुछ डिवाइस पर {mic_icon} को दबाकर रखें)।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{globe_icon}/{keyboard_icon} を押して Scribe キーボードを選択します（一部のデバイスでは {mic_icon} を長押しします）。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11369,6 +12005,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Scribe कीबोर्ड चुनने के लिए {globe_icon} बटन दबाएं।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{globe_icon} ボタンを押して Scribe キーボードを選択します。"
           }
         },
         "kn" : {
@@ -11395,6 +12037,12 @@
             "value" : "पूरा ट्यूटोरियल शुरू करें"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "チュートリアルを最初から始める"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11417,6 +12065,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "क्रिया संयोजन"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "動詞の活用"
           }
         },
         "kn" : {
@@ -11443,6 +12097,12 @@
             "value" : "Scribe Wikidata पर किसी भी क्रिया का संयोजन कर सकता है! अपने कीबोर्ड के ऊपर-बाएं कोने में पेंसिल जैसी Scribe की पर टैप करें, और {conjugate} चुनें।\n\nजिस क्रिया का आप संयोजन करना चाहते हैं उसे लिखें, ▶ दबाएं, और आपको सभी क्रिया कालों वाली एक तालिका दिखाई देगी। आपको जो चाहिए उसे चुनें और वह जोड़ दी जाएगी!"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe はウィキデータにあるどんな動詞でも活用できます！キーボード左上の鉛筆のような Scribe キーをタップして、{conjugate} を選択してください。\n\n活用したい動詞を入力して ▶ を押すと、すべての時制をまとめた表が表示されます。必要な形を選ぶと、その形が入力されます！"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11465,6 +12125,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{language} के लिए क्रिया संयोजन उपलब्ध नहीं है क्योंकि क्रियाओं में संयोजन नहीं होते। कृपया अगले ट्यूटोरियल पर आगे बढ़ें।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "動詞に活用がないため、{language} では動詞の活用を利用できません。次のチュートリアルに進んでください。"
           }
         },
         "kn" : {
@@ -11491,6 +12157,12 @@
             "value" : "शब्द अनुवाद"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "単語の翻訳"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11515,6 +12187,12 @@
             "value" : "आइए Wiktionary अनुवाद के साथ अनुवाद करें! अपने कीबोर्ड के ऊपर-बाएं कोने में पेंसिल जैसी Scribe की पर टैप करें, और {translate} चुनें।\n\nफिर वह शब्द लिखें जिसका आप अनुवाद करना चाहते हैं, ▶ दबाएं, और अनुवाद आपको वापस मिल जाएगा।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ウィクショナリーの翻訳で単語を訳してみましょう！キーボード左上の鉛筆のような Scribe キーをタップして、{translate} を選択してください。\n\n翻訳したい単語を入力して ▶ を押すと、翻訳が表示されます。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11537,6 +12215,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ऐप की भाषा और स्वरूप से जुड़ी सेटिंग्स यहां मिलेंगी।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "アプリの言語と表示に関する設定はここにあります。"
           }
         },
         "kn" : {
@@ -11898,6 +12582,12 @@
             "value" : "विराम चिह्नों के लिए ऑटो-स्पेस"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "句読点のスペースを自動調整"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -11920,6 +12610,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "विराम चिह्नों के आसपास स्पेस को स्वचालित रूप से समायोजित करें।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "句読点の前後のスペースを自動的に調整します。"
           }
         },
         "kn" : {
@@ -12959,6 +13655,12 @@
             "state" : "",
             "value" : "Enable keyboard clipboard"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーボードのクリップボードを有効化"
+          }
         }
       }
     },
@@ -12970,6 +13672,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Add the clipboard functionality to the keyboard for saving text."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "テキストを保存できるよう、キーボードにクリップボード機能を追加します。"
           }
         }
       }
@@ -13799,6 +14507,12 @@
             "value" : "की दबाने पर ध्वनि चलाएं"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キー押下時に音を鳴らす"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -13845,6 +14559,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "की दबाने पर डिवाइस से ध्वनि चलवाएं।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キーを入力したときにデバイスから音が鳴るようにします。"
           }
         },
         "kn" : {
@@ -15484,6 +16204,12 @@
             "value" : "आपने अपनी स्रोत अनुवाद भाषा बदल दी है। क्या आप {source_language} से अनुवाद करने के लिए नया डेटा डाउनलोड करना चाहेंगे?"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "翻訳元の言語を変更しました。{source_language} から翻訳できるよう、新しいデータをダウンロードしますか？"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -15523,6 +16249,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{source_language} रखें"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{source_language} のままにする"
           }
         },
         "kn" : {
@@ -15712,7 +16444,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "",
-            "value" : "翻訳先の言語を変更します。"
+            "value" : "翻訳元の言語を変更します。"
           }
         },
         "kn" : {
@@ -17470,6 +18202,12 @@
             "state" : "",
             "value" : "Cancel"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "キャンセル"
+          }
         }
       }
     },
@@ -17488,6 +18226,12 @@
             "state" : "",
             "value" : "ठीक है"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "OK"
+          }
         }
       }
     },
@@ -17505,6 +18249,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "आप एक ऐसी थीम चुन रहे हैं जो आपकी सिस्टम डिफ़ॉल्ट सेटिंग के विपरीत है। क्या आप वाकई आगे बढ़ना चाहते हैं?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "システムの既定とは異なるテーマを選択しようとしています。このまま進めてもよろしいですか？"
           }
         },
         "kn" : {
@@ -17529,6 +18279,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "थीम ओवरराइड"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "テーマの上書き"
           }
         },
         "kn" : {
@@ -17668,6 +18424,12 @@
             "value" : "सेटिंग्स टैब पर जाएं।"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "「設定」タブへ移動します。"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -17805,6 +18567,12 @@
             "value" : "Scribe कॉन्जुगेट देखें!"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe Conjugate を使ってみてください！"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -17827,6 +18595,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Scribe कॉन्जुगेट को इसके ज़रिए शेयर करें..।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe Conjugate を共有"
           }
         },
         "kn" : {
@@ -17853,6 +18627,12 @@
             "value" : "Scribe देखें!"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe を使ってみてください！"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "",
@@ -17875,6 +18655,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Scribe को इसके ज़रिए शेयर करें..।"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe を共有"
           }
         },
         "kn" : {
