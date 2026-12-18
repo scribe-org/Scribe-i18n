@@ -11595,6 +11595,18 @@
         }
       }
     },
+    "i18n.app.keyboard.tutorial.declension.note" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "If your second language is not German or Russian,  then this functionality won't work."
+          }
+        }
+      }
+    },
     "i18n.app.keyboard.tutorial.description_android" : {
       "comment" : "",
       "extractionState" : "stale",

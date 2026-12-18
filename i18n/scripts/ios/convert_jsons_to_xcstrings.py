@@ -2,6 +2,7 @@
 """
 Converts from Scribe-i18n localization JSON files to the Localizable.xcstrings file.
 
+Attn: This script must be ran within the Scribe-i18n Git subtree of Scribe-iOS so that "stale" is assigned appropriately.
 
 Usage:
     python3 i18n/scripts/ios/convert_jsons_to_xcstrings.py
