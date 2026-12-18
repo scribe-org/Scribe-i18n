@@ -6862,6 +6862,18 @@
         }
       }
     },
+    "i18n.app.clipboard.pin" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Pin"
+          }
+        }
+      }
+    },
     "i18n.app.clipboard.title" : {
       "comment" : "",
       "extractionState" : "stale",
@@ -6888,6 +6900,18 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್"
+          }
+        }
+      }
+    },
+    "i18n.app.clipboard.unpin" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Unpin"
           }
         }
       }
