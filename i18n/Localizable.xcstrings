@@ -11571,6 +11571,30 @@
         }
       }
     },
+    "i18n.app.keyboard.tutorial.declension" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Declension"
+          }
+        }
+      }
+    },
+    "i18n.app.keyboard.tutorial.declension.instruction" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Scribe can show the declensions of pronouns based on the cases of prepositions found on Wikidata.\nWrite the word “with” in a language with pronoun declension and press space. Notice the suggestion of the case that appears on the keyboard's top bar. Now try typing the word for “in” and press space.\nTry pressing one of the case suggestions!"
+          }
+        }
+      }
+    },
     "i18n.app.keyboard.tutorial.description_android" : {
       "comment" : "",
       "extractionState" : "stale",
