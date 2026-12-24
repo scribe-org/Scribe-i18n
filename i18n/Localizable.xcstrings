@@ -59,6 +59,12 @@
             "value" : "बारेमा"
           }
         },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Om Scribe"
+          }
+        },
         "ta" : {
           "stringUnit" : {
             "state" : "",
@@ -178,6 +184,12 @@
             "state" : "",
             "value" : "उपलब्ध डेटा"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Tillgänglig Data"
+          }
         }
       }
     },
@@ -231,6 +243,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ब्लग पोस्टहरू"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Blogginlägg"
           }
         }
       }
@@ -383,6 +401,12 @@
             "value" : "पूर्वाधार"
           }
         },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Dataextrahering"
+          }
+        },
         "ta" : {
           "stringUnit" : {
             "state" : "",
@@ -447,6 +471,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "डेटा सर्भर"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Dataserver"
           }
         }
       }
@@ -615,6 +645,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "किबोर्ड एप्स"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Tangentboards-appar"
           }
         }
       }
@@ -855,6 +891,12 @@
             "state" : "",
             "value" : "हाम्रो समुदाय"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Vår Community"
+          }
         }
       }
     },
@@ -1028,6 +1070,12 @@
             "state" : "",
             "value" : "स्क्राइबलाई समर्थन गर्नुहोस्"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Stöd Scribe"
+          }
         }
       }
     },
@@ -1153,6 +1201,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ट्रेडमार्क नीति"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Varumärkespolicy"
           }
         },
         "ta" : {
@@ -1340,6 +1394,12 @@
             "state" : "",
             "value" : "എല്ലാം മായ്‌ക്കുക"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Rensa allt"
+          }
         }
       }
     },
@@ -1375,6 +1435,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "സ്ഥിരീകരണം"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Bekräfta"
           }
         }
       }
@@ -1412,6 +1478,12 @@
             "state" : "",
             "value" : "ഇല്ലാതാക്കുക"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Ta bort"
+          }
         }
       }
     },
@@ -1435,6 +1507,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ダウンロード"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Ladda ner"
           }
         }
       }
@@ -1918,6 +1996,12 @@
             "state" : "",
             "value" : "ಸುಳಿವು"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Tips"
+          }
         }
       }
     },
@@ -1964,6 +2048,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "इन्डोनेसियन"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Indonesiska"
           }
         },
         "tr" : {
@@ -2172,6 +2262,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "नर्वेजियन"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Norska"
           }
         }
       }
@@ -6858,6 +6954,30 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಿ"
+          }
+        }
+      }
+    },
+    "i18n.app.clipboard.image_paste_failed" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Could not paste image"
+          }
+        }
+      }
+    },
+    "i18n.app.clipboard.paste_image" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Paste image"
           }
         }
       }
