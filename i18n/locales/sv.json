@@ -66,7 +66,7 @@
   "i18n.app.about.legal.third_party.entry_simple_keyboard": "Simple Keyboard\n• Upphovsman: Simple Mobile Tools\n• Licens: GPL-3.0\n• Länk: https://github.com/SimpleMobileTools/Simple-Keyboard/blob/main/LICENSE",
   "i18n.app.about.legal.third_party.text_1": "Utvecklarna på Scribe (SCRIBE) har utvecklat iOS-applikationen \"Scribe - Language Keyboards\" (TJÄNST) med hjälp av kod från tredje part. All källkod använd i skapelsen av denna TJÄNST kommer ifrån källor som ger oss full tillåtelse att använda koden på det sätt som görs av TJÄNSTEN. Nedan listas källkoden som TJÄNSTEN är baserad på och licenserna som sammanfaller. \n\nFöljande lista listar all källkod, upphovsmän, licensen som gällde vid tillfället av användandet och en länk till licensen.",
   "i18n.app.about.title": "Om",
-  "i18n.app.about.title_alt_text": "Nagivera till sidan Om",
+  "i18n.app.about.title_alt_text": "Nagivera till sidan Om.",
   "i18n.app.accessibility.back": "Tillbaka",
   "i18n.app.accessibility.clear": "Rensa",
   "i18n.app.accessibility.keyboard_icon": "Tangentbords-ikon",
