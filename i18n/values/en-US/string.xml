@@ -274,4 +274,5 @@
     <string name="i18n.app.share.conjugate.share_via">Share Scribe Conjugate via...</string>
     <string name="i18n.app.share.keyboard.check_out">Check out Scribe!</string>
     <string name="i18n.app.share.keyboard.share_via">Share Scribe via...</string>
+    <string name="i18n.app.update_required_for_new_data">A new version of Scribe\'s language data API has been released with even more data! Please update your application to access the new API.</string>
 </resources>

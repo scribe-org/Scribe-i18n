@@ -130,6 +130,12 @@
             "state" : "",
             "value" : "Android चेन्जलग"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Ändringslogg för Android"
+          }
         }
       }
     },
@@ -303,6 +309,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "परिवर्तन लग"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Ändringslogg"
           }
         }
       }
@@ -711,6 +723,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "थप जान्नुहोस्"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Läs mer"
           }
         },
         "ta" : {
@@ -1135,6 +1153,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "समर्थकहरू"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Stödjare"
           }
         },
         "ta" : {
@@ -4819,6 +4843,12 @@
             "state" : "",
             "value" : "ಅಮೆಜಾನ್ ಆ್ಯಪ್‌ಸ್ಟೋರ್‌ನಲ್ಲಿ ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Betygsätt oss på Amazon Appstore"
+          }
         }
       }
     },
@@ -4848,6 +4878,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ಎಫ್-ಡ್ರಾಯ್ಡ್ ನಲ್ಲಿ ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Betygsätt oss på F-Droid"
           }
         }
       }
@@ -4879,6 +4915,12 @@
             "state" : "",
             "value" : "ಗ್ಯಾಲಕ್ಸಿ ಸ್ಟೋರ್‌ನಲ್ಲಿ ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Betygsätt oss på Galaxy Store"
+          }
         }
       }
     },
@@ -4908,6 +4950,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ಗೂಗಲ್ ಪ್ಲೇ ಸ್ಟೋರ್‌ನಲ್ಲಿ ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Betygsätt oss på Google Play Store"
           }
         }
       }
@@ -6481,6 +6529,12 @@
             "state" : "",
             "value" : "ಅಬೌಟ್ ಟ್ಯಾಬ್‌ಗೆ ಹೋಗಿ."
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Nagivera till sidan Om."
+          }
         }
       }
     },
@@ -6511,6 +6565,12 @@
             "state" : "",
             "value" : "ಹಿಂದೆ"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Tillbaka"
+          }
         }
       }
     },
@@ -6540,6 +6600,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ಅಳಿಸಿ"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Rensa"
           }
         }
       }
@@ -6602,6 +6668,12 @@
             "value" : "globe icon"
           }
         },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "ग्लोब आइकन"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "",
@@ -6650,10 +6722,22 @@
             "value" : "keyboard icon"
           }
         },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "कीबोर्ड आइकन"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "",
             "value" : "キーボード アイコン"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Tangentbords-ikon"
           }
         }
       }
@@ -6698,10 +6782,22 @@
             "value" : "microphone icon"
           }
         },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "माइक्रोफोन आइकन"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "",
             "value" : "マイク アイコン"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Mikrofon-ikon"
           }
         }
       }
@@ -6714,6 +6810,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Play button"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "प्ले बटन"
           }
         },
         "ja" : {
@@ -6757,6 +6859,12 @@
             "state" : "",
             "value" : "ಬಲ ಬಾಣ"
           }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Högerpil"
+          }
         }
       }
     },
@@ -6786,6 +6894,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ಹುಡುಕಿ"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Sök"
           }
         }
       }
@@ -6967,6 +7081,18 @@
             "state" : "",
             "value" : "Could not paste image"
           }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "इमेज पेस्ट नहीं हो सकी"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Kunde inte klistra in bild"
+          }
         }
       }
     },
@@ -6979,6 +7105,18 @@
             "state" : "",
             "value" : "Paste image"
           }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "इमेज पेस्ट करें"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Klistra in bild"
+          }
         }
       }
     },
@@ -6990,6 +7128,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Pin"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "पिन करें"
           }
         }
       }
@@ -7032,6 +7176,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Unpin"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "अनपिन करें"
           }
         }
       }
@@ -7362,6 +7512,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "ವಿಕಿಡೇಟಾದಲ್ಲಿ ದತ್ತಾಂಶ ಲಭ್ಯವಿಲ್ಲ"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Data finns inte i Wikidata"
           }
         }
       }
@@ -8190,6 +8346,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Could not check for updates. Please try again."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "अपडेट चेक नहीं हो सका। कृपया फिर से कोशिश करें।"
           }
         },
         "ja" : {
@@ -9206,6 +9368,12 @@
             "value" : "Checking for updates..."
           }
         },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "अपडेट चेक हो रहे हैं..।"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "",
@@ -9224,6 +9392,12 @@
             "value" : "Are you sure you want to delete {language} data?"
           }
         },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "क्या आप {language} का डेटा डिलीट करना चाहते हैं?"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "",
@@ -9240,6 +9414,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "{language} data deleted successfully"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "{language} का डेटा सफलतापूर्वक डिलीट हो गया"
           }
         },
         "ja" : {
@@ -11401,6 +11581,12 @@
             "value" : "Clipboard is off"
           }
         },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "क्लिपबोर्ड बंद है"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "",
@@ -11419,6 +11605,12 @@
             "value" : "Enable the clipboard to save and paste copied text across apps."
           }
         },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "कॉपी किया गया टेक्स्ट सेव करने और दूसरे ऐप्स में पेस्ट करने के लिए क्लिपबोर्ड चालू करें।"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "",
@@ -11435,6 +11627,12 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Turn on clipboard"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "क्लिपबोर्ड चालू करें"
           }
         },
         "ja" : {
@@ -18859,6 +19057,18 @@
           "stringUnit" : {
             "state" : "",
             "value" : "Scribe ಅನ್ನು ಇದರ ಮೂಲಕ ಹಂಚಿಕೊಳ್ಳಿ..."
+          }
+        }
+      }
+    },
+    "i18n.app.update_required_for_new_data" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "A new version of Scribe's language data API has been released with even more data! Please update your application to access the new API."
           }
         }
       }
