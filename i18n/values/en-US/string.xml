@@ -104,6 +104,7 @@
     <string name="i18n.app.conjugate.choose_conjugation.all_tenses">All tenses</string>
     <string name="i18n.app.conjugate.choose_conjugation.select_tense">Select tense</string>
     <string name="i18n.app.conjugate.choose_conjugation.title">Choose a conjugation below</string>
+    <string name="i18n.app.conjugate.clear_all_confirmation">Are you sure you want to clear all recently conjugated verbs?</string>
     <string name="i18n.app.conjugate.data_not_present_in_wikidata">Data not present in Wikidata</string>
     <string name="i18n.app.conjugate.loading_tables">Loading conjugation tables...</string>
     <string name="i18n.app.conjugate.recently_conjugated.title">Recently conjugated</string>

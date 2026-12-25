@@ -7324,6 +7324,18 @@
         }
       }
     },
+    "i18n.app.conjugate.clear_all_confirmation" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Are you sure you want to clear all recently conjugated verbs?"
+          }
+        }
+      }
+    },
     "i18n.app.conjugate.data_not_present_in_wikidata" : {
       "comment" : "",
       "extractionState" : "stale",
