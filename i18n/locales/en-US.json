@@ -100,6 +100,7 @@
   "i18n.app.clipboard.title": "Clipboard",
   "i18n.app.clipboard.unpin": "Unpin",
   "i18n.app.conjugate.app_hint_tooltip": "Download verb data with the menu below to start conjugating verbs.",
+  "i18n.app.conjugate.capitalize_conjugations": "Capitalize conjugations",
   "i18n.app.conjugate.choose_conjugation.all_tenses": "All tenses",
   "i18n.app.conjugate.choose_conjugation.select_tense": "Select tense",
   "i18n.app.conjugate.choose_conjugation.title": "Choose a conjugation below",

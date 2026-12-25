@@ -7216,6 +7216,18 @@
         }
       }
     },
+    "i18n.app.conjugate.capitalize_conjugations" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Capitalize conjugations"
+          }
+        }
+      }
+    },
     "i18n.app.conjugate.choose_conjugation.all_tenses" : {
       "comment" : "",
       "extractionState" : "stale",

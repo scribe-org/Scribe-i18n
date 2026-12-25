@@ -101,6 +101,7 @@
     <string name="i18n.app.clipboard.title">Clipboard</string>
     <string name="i18n.app.clipboard.unpin">Unpin</string>
     <string name="i18n.app.conjugate.app_hint_tooltip">Download verb data with the menu below to start conjugating verbs.</string>
+    <string name="i18n.app.conjugate.capitalize_conjugations">Capitalize conjugations</string>
     <string name="i18n.app.conjugate.choose_conjugation.all_tenses">All tenses</string>
     <string name="i18n.app.conjugate.choose_conjugation.select_tense">Select tense</string>
     <string name="i18n.app.conjugate.choose_conjugation.title">Choose a conjugation below</string>
