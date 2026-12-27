@@ -6820,36 +6820,6 @@
         }
       }
     },
-    "i18n.app.accessibility.play_button" : {
-      "comment" : "",
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "",
-            "value" : "Play button"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "",
-            "value" : "प्ले बटन"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "",
-            "value" : "再生ボタン"
-          }
-        },
-        "kn" : {
-          "stringUnit" : {
-            "state" : "",
-            "value" : "ಪ್ಲೇ ಬಟನ್"
-          }
-        }
-      }
-    },
     "i18n.app.accessibility.right_arrow" : {
       "comment" : "",
       "extractionState" : "stale",
