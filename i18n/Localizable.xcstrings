@@ -16229,6 +16229,30 @@
         }
       }
     },
+    "i18n.app.settings.keyboard.layout.number_keys_on_abc" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Include number keys on ABC"
+          }
+        }
+      }
+    },
+    "i18n.app.settings.keyboard.layout.number_keys_on_abc.caption" : {
+      "comment" : "",
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "",
+            "value" : "Include a dedicated row of number keys above the main keyboard."
+          }
+        }
+      }
+    },
     "i18n.app.settings.keyboard.layout.period_and_comma" : {
       "comment" : "",
       "localizations" : {
